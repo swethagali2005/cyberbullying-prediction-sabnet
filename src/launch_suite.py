@@ -66,14 +66,19 @@ def ensure_web_app_running(open_browser: bool = True) -> None:
         env["NO_BROWSER"] = "1"
         env["PORT"] = str(PORT)
 
-        creation_flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        creation_flags = (
+            getattr(subprocess, "CREATE_NO_WINDOW", 0)
+            | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+        )
         try:
             subprocess.Popen(
                 [str(_resolve_python_exe()), str(PROJECT_ROOT / "src" / "app.py")],
                 cwd=str(PROJECT_ROOT),
                 env=env,
+                stdin=subprocess.DEVNULL,
                 stdout=log_file,
                 stderr=subprocess.STDOUT,
+                close_fds=True,
                 creationflags=creation_flags,
             )
         finally:
@@ -94,7 +99,11 @@ def main() -> None:
     if sys.stderr is None:
         sys.stderr = open(os.devnull, "w", encoding="utf-8")
 
+    web_only = "--web-only" in sys.argv[1:]
+
     if not (ARTIFACTS_DIR / "model_meta.json").exists():
+        if web_only:
+            return
         import tkinter as tk
         from tkinter import messagebox
 
@@ -108,7 +117,9 @@ def main() -> None:
         root.destroy()
         return
 
-    ensure_web_app_running(open_browser=True)
+    ensure_web_app_running(open_browser=not web_only)
+    if web_only:
+        return
 
     # Launch Desktop GUI in-process
     src_dir = str(PROJECT_ROOT / "src")

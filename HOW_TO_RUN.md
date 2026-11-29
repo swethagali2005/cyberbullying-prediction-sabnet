@@ -18,7 +18,7 @@ Or launch them individually from `c:\Project`:
 | **Desktop App (GUI) only** | `run_desktop.bat` | Opens the native Tkinter desktop window (no browser needed) |
 | **Quick Web Start** | `start_app.bat` | Starts the Web App and opens `http://127.0.0.1:5000` |
 
-> **Note:** When using the Desktop shortcut or `launch_app.bat`, the Web Server runs silently in the background (`logs\web_server.log`) and automatically reuses port `5000` if already running—so re-opening the shortcut never causes a port conflict.
+> **Note:** When using the Desktop shortcut or `launch_app.bat`, the Web Server runs silently in the background (`logs\web_server.log`) and automatically reuses port `5000` if already running—so re-opening the shortcut never causes a port conflict. A Windows Startup shortcut (`SAB-Net Web Server.lnk` in `shell:startup`) also starts the background Web Server automatically when you sign in to Windows (`--web-only` mode).
 
 ---
 
