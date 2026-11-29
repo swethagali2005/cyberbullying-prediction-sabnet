@@ -19,7 +19,7 @@
 | openpyxl     | 3.1.5   |
 | nltk         | 3.10.3  |
 
-**Status:** All components verified error-free on 2026-09-27.
+**Status:** All components verified error-free on 2026-11-29. See [HOW_TO_RUN.md](HOW_TO_RUN.md) for the simplified launch guide.
 
 ---
 
@@ -303,4 +303,4 @@ Performance (CYBY24 benchmark):
 
 ---
 
-Last verified: 2026-09-27 | Python 3.14.7 | All tests passing
+Last verified: 2026-11-29 | Python 3.13.15 | All tests passing
