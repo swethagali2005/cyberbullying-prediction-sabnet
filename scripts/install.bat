@@ -8,7 +8,7 @@ if not exist "%BASE_PY%" set "BASE_PY=py -3.13"
 if not exist ".venv\Scripts\python.exe" (
     echo Creating Python 3.13 virtual environment...
     if exist "%LOCALAPPDATA%\Programs\Python\Python313\python.exe" (
-        "%LOCALAPPDATA%\Programs\Python\Python313\python.exe" -m venv --system-site-packages .venv
+        "%LOCALAPPDATA%\Programs\Python\Python313\python.exe" -m venv .venv
     ) else (
         py -3.13 -m venv .venv 2>nul || py -m venv .venv
     )

@@ -4,36 +4,26 @@
 
 # ==============================================================================
 # ⭐ [CORE & ESSENTIAL] - STRICTLY REQUIRED TO RUN THE ENTIRE PROJECT
-# Includes: SAB-Net Core Engine, Web App (Flask), Desktop App (Tkinter), 
-# Excel Dataset Loader, and Word Document Generator.
+# Pinned to Windows 11 Smart App Control compatible Python 3.13 versions.
 # ==============================================================================
 
-scikit-learn==1.9.1      # Core ML models, TF-IDF vectorizer, GroupShuffleSplit & MSP filter
-pandas>=2.0.0             # Dataset manipulation and thread grouping
-scipy>=1.10.0             # Sparse feature matrix stacking (sp.hstack)
-joblib>=1.3.0             # Fast loading and saving of pre-trained models (.joblib)
-flask>=3.0.0              # Full-stack web server and REST API
-openpyxl>=3.1.0           # Reading the raw CYBY24 benchmark Excel dataset
-nltk>=3.9.0               # Optional VADER sentiment features with regex fallback
+scikit-learn==1.5.2      # Core ML models, TF-IDF vectorizer, GroupShuffleSplit & MSP filter
+pandas==2.2.3             # Dataset manipulation and thread grouping
+scipy==1.14.1             # Sparse feature matrix stacking (sp.hstack)
+numpy==2.1.3              # Core numerical computing
+joblib==1.4.2             # Fast loading and saving of pre-trained models (.joblib)
+flask==3.1.0              # Full-stack web server and REST API
+openpyxl==3.1.5           # Reading the raw CYBY24 benchmark Excel dataset
+nltk==3.9.1               # Optional VADER sentiment features with regex fallback
 
 # Note: Tkinter is built-in with Python and requires no pip installation.
 
 
 # ==============================================================================
 # 💡 [OPTIONAL] - ONLY NEEDED FOR DEEP LEARNING (BERT / BiLSTM) BASELINE
-# Not required for running SAB-Net, the Web Studio, or the Desktop GUI.
-# Only needed if you run: python src/cyby24_pipeline.py --model paper
 # ==============================================================================
 
 # torch>=2.2.0
 # transformers>=4.40.0
 # sentencepiece>=0.2.0
 # safetensors>=0.4.0
-
-
-# ==============================================================================
-# 🔧 [OPTIONAL] - DEVELOPMENT & INTERACTIVE NOTEBOOK UTILITIES
-# ==============================================================================
-
-# tqdm>=4.66.0
-# jupyter>=1.0.0

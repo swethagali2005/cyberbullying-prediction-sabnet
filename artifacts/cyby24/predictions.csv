@@ -1,561 +1,561 @@
 thread_id,true_severity,predicted_severity,confidence,standalone_prediction,change_of_mind
-1.62180799325899e+18,bullying with low aggression,aggression,0.47285037127760976,bullying with low aggression,True
-1.62180832762463e+18,aggression,aggression,0.6540995601830649,aggression,False
-1.62180967615628e+18,aggression,aggression,0.545113453079645,aggression,False
-1.62181224471477e+18,bullying with low aggression,aggression,0.6852960211741271,aggression,False
-1.62181269802657e+18,normal,aggression,0.4907082524289079,normal,True
-1.62181329525342e+18,bullying with low aggression,bullying with low aggression,0.7120559382532285,bullying with low aggression,False
-1.62181487887168e+18,aggression,aggression,0.8011552914796356,aggression,False
-1.62181742135815e+18,aggression,aggression,0.652645869276293,aggression,False
-1.62181947417206e+18,aggression,normal,0.7405707330610549,normal,False
-1.62182003257658e+18,aggression,aggression,0.6594621468793543,normal,True
-1.62182020739094e+18,normal,aggression,0.48745754481982556,aggression,False
-1.62182030320142e+18,normal,aggression,0.6693669685696316,normal,True
-1.62182221070797e+18,aggression,normal,0.46473158352780375,normal,False
-1.62182419308291e+18,bullying with low aggression,aggression,0.8515414781220682,aggression,False
-1.62182554772149e+18,normal,aggression,0.8004880983619613,aggression,False
-1.62182590091542e+18,bullying with low aggression,aggression,0.7750604141928666,aggression,False
-1.621826798337e+18,aggression,bullying with low aggression,0.6159603021039329,bullying with low aggression,False
-1.62182731295295e+18,bullying with low aggression,bullying with low aggression,0.435459083705124,bullying with low aggression,False
-1.62182842366345e+18,normal,aggression,0.3933973812146457,normal,True
-1.62182880054265e+18,normal,aggression,0.7339925206471906,aggression,False
-1.62185715080797e+18,aggression,aggression,0.5026848297175939,normal,True
-1.62185905873394e+18,aggression,aggression,0.49368389097753335,aggression,False
-1.62185932383922e+18,normal,normal,0.506449976342465,normal,False
-1.62185988625341e+18,aggression,normal,0.6126965418513833,normal,False
-1.62186174557155e+18,bullying with low aggression,aggression,0.8533831315097852,aggression,False
-1.62186220641655e+18,normal,normal,0.3370015556955914,normal,False
-1.62186416586958e+18,aggression,aggression,0.5210555644948448,aggression,False
-1.62186451126213e+18,aggression,aggression,0.4654920326465109,normal,True
-1.6218646603361e+18,bullying with high aggression,bullying with low aggression,0.40151323768613423,bullying with low aggression,False
-1.62186562308814e+18,aggression,normal,0.30919502905188156,aggression,True
-1.62186589971937e+18,bullying with low aggression,aggression,0.5326473840726509,normal,True
-1.62186604212439e+18,aggression,aggression,0.6827562101708835,aggression,False
-1.62186796704147e+18,aggression,aggression,0.7706637077297769,aggression,False
-1.62186926993901e+18,bullying with low aggression,aggression,0.566520975677332,aggression,False
-1.621869568947e+18,aggression,aggression,0.7497216853603912,aggression,False
-1.62186988336436e+18,bullying with low aggression,aggression,0.6334852587427594,aggression,False
-1.62187155520133e+18,bullying with low aggression,aggression,0.3899392261054783,normal,True
-1.62187157560242e+18,normal,aggression,0.5031404703385941,aggression,False
-1.62187195092144e+18,bullying with low aggression,aggression,0.8187565635003361,aggression,False
-1.62187256319754e+18,aggression,aggression,0.6098196557722128,aggression,False
-1.62187284981531e+18,bullying with low aggression,aggression,0.4058153857788617,bullying with low aggression,True
-1.62187380994593e+18,aggression,aggression,0.8906679718642483,aggression,False
-1.62187437557746e+18,aggression,aggression,0.5445309951260634,normal,True
-1.62187538145107e+18,aggression,bullying with low aggression,0.5524459766265493,aggression,True
-1.62187607517233e+18,aggression,normal,0.37384488954440986,normal,False
-1.62187621280826e+18,normal,aggression,0.5249754106605123,normal,True
-1.6218771983983e+18,bullying with low aggression,aggression,0.8165682378305955,aggression,False
-1.6218780800284e+18,aggression,normal,0.9150273143313815,normal,False
-1.62187809441513e+18,normal,aggression,0.6006394456351618,normal,True
-1.62187849242079e+18,aggression,aggression,0.52991705608414,bullying with low aggression,True
-1.62187893365746e+18,normal,bullying with low aggression,0.44829505865584246,aggression,True
-1.62187927274177e+18,aggression,aggression,0.5140845495706164,aggression,False
-1.62188146897572e+18,bullying with high aggression,bullying with low aggression,0.5892886664100234,bullying with low aggression,False
-1.62188165627235e+18,aggression,aggression,0.7628508467736845,aggression,False
-1.62188279985365e+18,aggression,aggression,0.416921456280984,aggression,False
-1.62188449709544e+18,bullying with low aggression,aggression,0.7335302719362894,bullying with low aggression,True
-1.62188463384653e+18,normal,aggression,0.8498417763406698,aggression,False
-1.62188574389014e+18,aggression,bullying with low aggression,0.5236186069188441,aggression,True
-1.62188602198919e+18,aggression,bullying with low aggression,0.511231506660043,normal,True
-1.62188846719297e+18,normal,normal,0.6441232340847852,normal,False
-1.62188945691035e+18,normal,bullying with low aggression,0.4609882441359624,bullying with low aggression,False
-1.62188997823316e+18,aggression,aggression,0.6462676430192258,aggression,False
-1.62189073643731e+18,aggression,aggression,0.746903064759817,aggression,False
-1.62189074046402e+18,aggression,aggression,0.8478475237400026,aggression,False
-1.62189106314422e+18,aggression,normal,0.6611487141801877,normal,False
-1.62189194862471e+18,bullying with low aggression,bullying with low aggression,0.4989627660083392,bullying with low aggression,False
-1.6218924131187e+18,aggression,normal,0.5357697896990774,normal,False
-1.6218960201866e+18,bullying with low aggression,bullying with low aggression,0.730460368911272,bullying with low aggression,False
-1.62189679163655e+18,normal,aggression,0.6554859605737301,aggression,False
-1.62189790979187e+18,normal,aggression,0.5504051234063344,aggression,False
-1.62189809806997e+18,bullying with low aggression,aggression,0.8531271557427399,aggression,False
-1.62189824147741e+18,bullying with low aggression,bullying with low aggression,0.3618557828829355,aggression,True
-1.62189987170707e+18,aggression,aggression,0.8181348707842612,aggression,False
-1.6219009563667e+18,bullying with high aggression,aggression,0.5099289234597498,bullying with low aggression,True
-1.62190209590018e+18,aggression,aggression,0.4514802342432491,normal,True
-1.62190295313619e+18,bullying with low aggression,aggression,0.5946966716974047,aggression,False
-1.62190364621132e+18,bullying with low aggression,aggression,0.4415319873329272,aggression,False
-1.62190367358345e+18,aggression,aggression,0.8309789341639156,aggression,False
-1.62190393350445e+18,aggression,aggression,0.47740466323192005,normal,True
-1.62190402222676e+18,aggression,bullying with low aggression,0.6360732299683729,bullying with low aggression,False
-1.62190445684891e+18,normal,aggression,0.37827888921803476,aggression,False
-1.62190448533218e+18,aggression,aggression,0.6652608870821246,aggression,False
-1.6219050540507e+18,aggression,aggression,0.7682631912132659,aggression,False
-1.62190521015833e+18,aggression,normal,0.6147387949401715,normal,False
-1.62190606227721e+18,aggression,aggression,0.35197217404272785,aggression,False
-1.62190650106443e+18,bullying with low aggression,aggression,0.5819328424735108,normal,True
-1.62190680179594e+18,aggression,aggression,0.45474492630139846,bullying with low aggression,True
-1.62190711399056e+18,bullying with low aggression,aggression,0.7464819647741893,aggression,False
-1.6219076417096e+18,bullying with low aggression,aggression,0.5296085227747944,normal,True
-1.62190838406777e+18,aggression,aggression,0.4349163545160116,aggression,False
-1.62190883985028e+18,aggression,aggression,0.6436703191122821,aggression,False
-1.62191010729764e+18,bullying with low aggression,aggression,0.43553639599295235,normal,True
-1.62191150367781e+18,normal,aggression,0.46119240992748445,aggression,False
-1.62191178791324e+18,aggression,aggression,0.7065799115012333,aggression,False
-1.62191241887915e+18,aggression,aggression,0.6276573543856198,normal,True
-1.62191259798023e+18,aggression,aggression,0.736110705708146,aggression,False
-1.62191312516648e+18,aggression,bullying with low aggression,0.40890166714892995,bullying with low aggression,False
-1.62191345507785e+18,aggression,normal,0.41485609346704094,normal,False
-1.62191376437831e+18,bullying with low aggression,aggression,0.8577264222806233,aggression,False
-1.62191446679001e+18,normal,aggression,0.40151689649490757,aggression,False
-1.62191506109802e+18,aggression,aggression,0.563091955299973,aggression,False
-1.62191507113052e+18,aggression,aggression,0.6598274413664953,aggression,False
-1.62191656913875e+18,aggression,aggression,0.5052007170400913,aggression,False
-1.6219168048671e+18,bullying with low aggression,bullying with low aggression,0.3952634711213376,aggression,True
-1.62191795412739e+18,aggression,normal,0.47499567803106174,bullying with low aggression,True
-1.62191869951394e+18,normal,normal,0.7318054034547394,normal,False
-1.62191995576671e+18,normal,normal,0.6194422180062376,normal,False
-1.62191999187968e+18,aggression,aggression,0.65088422277712,aggression,False
-1.62192018774519e+18,aggression,aggression,0.8706150032637321,aggression,False
-1.62192051987544e+18,aggression,aggression,0.3266932934116677,bullying with low aggression,True
-1.6219214267216e+18,normal,normal,0.6348113932045277,normal,False
-1.62192170550032e+18,normal,normal,0.8506345061806896,normal,False
-1.621922092773e+18,bullying with low aggression,aggression,0.8919920511416535,aggression,False
-1.62192239375616e+18,bullying with low aggression,aggression,0.4822643194382021,aggression,False
-1.62192272164175e+18,aggression,normal,0.8645366070426724,normal,False
-1.62192278042064e+18,bullying with high aggression,aggression,0.7455024114727339,aggression,False
-1.62192287201594e+18,aggression,aggression,0.8908129551699223,aggression,False
-1.62192516500017e+18,normal,aggression,0.4594988565449706,aggression,False
-1.6219252788459e+18,aggression,aggression,0.8197174788641238,bullying with low aggression,True
-1.62192698258063e+18,normal,aggression,0.7612917085229942,aggression,False
-1.62192777974998e+18,aggression,aggression,0.7535808280767616,aggression,False
-1.62192962301667e+18,aggression,aggression,0.7172977326454091,normal,True
-1.62192995934103e+18,aggression,aggression,0.5720399401228808,aggression,False
-1.62193030121046e+18,normal,aggression,0.6370003218143285,aggression,False
-1.62193033241609e+18,bullying with high aggression,normal,0.7549104909905417,normal,False
-1.62193111212059e+18,aggression,normal,0.7128817991402387,normal,False
-1.62193250113569e+18,aggression,aggression,0.8929156095575157,aggression,False
-1.62193550655553e+18,aggression,bullying with low aggression,0.5493080855718212,aggression,True
-1.62193586017312e+18,bullying with low aggression,normal,0.7482982789835018,normal,False
-1.62193649428503e+18,aggression,aggression,0.6447484632288888,aggression,False
-1.62193697426413e+18,aggression,normal,0.6837797002712243,normal,False
-1.6219383512586e+18,bullying with high aggression,bullying with low aggression,0.47741396239635703,bullying with low aggression,False
-1.62194330369957e+18,aggression,aggression,0.5912094574725724,aggression,False
-1.62194436302977e+18,normal,aggression,0.5800909190850587,aggression,False
-1.62194465931541e+18,aggression,aggression,0.7185945228854617,aggression,False
-1.62194504860998e+18,aggression,aggression,0.6568974079982862,aggression,False
-1.62194576906958e+18,bullying with high aggression,aggression,0.7361937782240211,aggression,False
-1.62194670767085e+18,aggression,normal,0.5598084049905592,normal,False
-1.62194733528984e+18,aggression,aggression,0.6507283482882074,normal,True
-1.62194757635342e+18,aggression,aggression,0.6881450571809707,aggression,False
-1.6219476621057e+18,aggression,normal,0.904959232247308,normal,False
-1.62194793147232e+18,aggression,aggression,0.47448679091159435,aggression,False
-1.62194864902126e+18,normal,aggression,0.49945900782517,aggression,False
-1.62195050683793e+18,aggression,aggression,0.7694327462019828,aggression,False
-1.62195116978985e+18,normal,aggression,0.598604503566335,normal,True
-1.62195147199784e+18,bullying with low aggression,aggression,0.6970585386828297,bullying with low aggression,True
-1.62195184197712e+18,aggression,aggression,0.7272502841816312,aggression,False
-1.62195402733543e+18,aggression,aggression,0.3585358331492628,bullying with high aggression,True
-1.62195470086114e+18,normal,aggression,0.41680253206176154,normal,True
-1.62195513618353e+18,bullying with low aggression,bullying with low aggression,0.4328785478815811,bullying with low aggression,False
-1.62195642578107e+18,aggression,normal,0.6941333957038314,normal,False
-1.62195688513705e+18,aggression,aggression,0.7539878081915785,aggression,False
-1.62195705675114e+18,aggression,bullying with low aggression,0.41142812426968545,aggression,True
-1.62195719312058e+18,aggression,aggression,0.6995832848139927,aggression,False
-1.62195964757267e+18,bullying with low aggression,aggression,0.6408294119496788,aggression,False
-1.62195975155375e+18,aggression,aggression,0.8585645724111588,aggression,False
-1.62196002574379e+18,aggression,aggression,0.492701440476742,aggression,False
-1.62196163447747e+18,normal,normal,0.6105944296103231,normal,False
-1.62196405603781e+18,normal,normal,0.7108579963925838,normal,False
-1.62196408187082e+18,aggression,aggression,0.7447154969764821,aggression,False
-1.62196419517557e+18,aggression,aggression,0.7259786990459575,aggression,False
-1.6219651795871e+18,normal,normal,0.48991588823330867,aggression,True
-1.62196552374223e+18,bullying with high aggression,aggression,0.3767849925053232,normal,True
-1.62196561589959e+18,aggression,normal,0.9280624401112303,normal,False
-1.62196595960198e+18,aggression,bullying with low aggression,0.6373735405980095,bullying with low aggression,False
-1.62196627402362e+18,aggression,aggression,0.5099847970153844,aggression,False
-1.62196780915143e+18,bullying with low aggression,aggression,0.7936378738877738,aggression,False
-1.62196933180536e+18,aggression,aggression,0.7714984226384718,aggression,False
-1.62197059318778e+18,normal,aggression,0.5242998807307409,normal,True
-1.62197077860547e+18,normal,aggression,0.7695535930730619,aggression,False
-1.62197084928803e+18,aggression,aggression,0.8172059897601911,aggression,False
-1.62197263636747e+18,bullying with low aggression,aggression,0.4689668770567491,normal,True
-1.62197373233098e+18,aggression,bullying with low aggression,0.4240368754720409,aggression,True
-1.62197469385811e+18,aggression,aggression,0.6712860413524738,aggression,False
-1.62197572489801e+18,bullying with low aggression,aggression,0.735273294511866,aggression,False
-1.62197676164581e+18,aggression,aggression,0.8510890932912092,aggression,False
-1.62197716383762e+18,aggression,normal,0.483036385235139,aggression,True
-1.62197738675657e+18,normal,normal,0.5017962201319495,normal,False
-1.621978861193e+18,normal,aggression,0.5974612419872138,normal,True
-1.62198038888408e+18,aggression,normal,0.4616883420686252,normal,False
-1.62198172594013e+18,aggression,aggression,0.7357401075094713,aggression,False
-1.62198231758036e+18,bullying with low aggression,normal,0.39693965796313097,aggression,True
-1.6219832129593e+18,aggression,aggression,0.8666316141440087,aggression,False
-1.62198541240208e+18,aggression,normal,0.36145012806868476,aggression,True
-1.62198899593993e+18,bullying with low aggression,normal,0.566311035838341,aggression,True
-1.621989017767e+18,aggression,aggression,0.8620553890964816,aggression,False
-1.62199199970743e+18,normal,aggression,0.6842024073628432,aggression,False
-1.62199259651914e+18,bullying with low aggression,aggression,0.7381195534771964,normal,True
-1.62199462706167e+18,aggression,aggression,0.6479394436233135,aggression,False
-1.62199494273758e+18,aggression,aggression,0.7838754149505562,normal,True
-1.62199497296171e+18,bullying with high aggression,bullying with low aggression,0.7881312510596913,bullying with high aggression,True
-1.62199550703066e+18,bullying with high aggression,bullying with low aggression,0.3369402510322402,bullying with high aggression,True
-1.62199558080863e+18,aggression,aggression,0.8700096082963659,aggression,False
-1.62199851172956e+18,bullying with low aggression,aggression,0.8239704127033441,aggression,False
-1.62199886794742e+18,bullying with low aggression,aggression,0.4727336308895213,aggression,False
-1.62200000332035e+18,bullying with low aggression,bullying with low aggression,0.46953775300824774,bullying with low aggression,False
-1.622001131974e+18,aggression,aggression,0.6952312387757257,aggression,False
-1.62200143768006e+18,bullying with low aggression,aggression,0.44465709701889783,aggression,False
-1.62200280222974e+18,bullying with low aggression,aggression,0.46244082340312165,bullying with low aggression,True
-1.62200332960896e+18,normal,aggression,0.6933498517014793,normal,True
-1.62200521280949e+18,bullying with low aggression,aggression,0.5071672010708671,aggression,False
-1.62200538221325e+18,normal,aggression,0.6810491225917737,bullying with low aggression,True
-1.62200581449936e+18,aggression,aggression,0.6654011535351312,aggression,False
-1.62200590223161e+18,aggression,aggression,0.4935136950051192,aggression,False
-1.62200662000288e+18,normal,aggression,0.757665133287611,aggression,False
-1.62200726043936e+18,aggression,normal,0.5461149400658784,aggression,True
-1.62200789640907e+18,aggression,aggression,0.6129920097670628,aggression,False
-1.62200894481749e+18,aggression,normal,0.7286890153249839,normal,False
-1.6220091791488e+18,aggression,bullying with low aggression,0.3732661612412739,aggression,True
-1.6220109140808e+18,bullying with low aggression,aggression,0.6610751662166124,aggression,False
-1.62201123241158e+18,bullying with low aggression,normal,0.4035452615064902,bullying with low aggression,True
-1.62201165327226e+18,aggression,aggression,0.8119735006179639,aggression,False
-1.62201595954748e+18,aggression,aggression,0.4510545733881668,aggression,False
-1.62201680801759e+18,normal,aggression,0.8005707376314092,aggression,False
-1.62201704148074e+18,normal,aggression,0.6894718891028265,aggression,False
-1.62201828987753e+18,aggression,aggression,0.3567902915270339,normal,True
-1.62201863910375e+18,normal,normal,0.9111093331671771,normal,False
-1.62202064131788e+18,aggression,aggression,0.6780590600714065,aggression,False
-1.62202162364062e+18,aggression,aggression,0.5294137369905559,aggression,False
-1.62202182409464e+18,bullying with low aggression,aggression,0.4381497881582878,aggression,False
-1.62202397813417e+18,aggression,aggression,0.8107541136385525,aggression,False
-1.62202414219016e+18,bullying with low aggression,aggression,0.6924436573691873,aggression,False
-1.62202532741643e+18,normal,aggression,0.7415115119626258,aggression,False
-1.62202661372556e+18,aggression,bullying with low aggression,0.5013382014314058,bullying with low aggression,False
-1.62202796960162e+18,bullying with low aggression,aggression,0.6136870301858314,aggression,False
-1.62203016276515e+18,bullying with high aggression,aggression,0.41660770101518546,bullying with low aggression,True
-1.6220307728479e+18,bullying with low aggression,aggression,0.6710171596666947,aggression,False
-1.62203081250927e+18,aggression,aggression,0.4627701388663633,bullying with low aggression,True
-1.62203173972699e+18,aggression,aggression,0.4614326333868114,aggression,False
-1.62203174151807e+18,aggression,aggression,0.867303075881966,aggression,False
-1.62203258706055e+18,bullying with low aggression,bullying with low aggression,0.5945084339170749,bullying with low aggression,False
-1.62203357489444e+18,bullying with low aggression,aggression,0.6680234270799593,aggression,False
-1.6220351164354e+18,aggression,normal,0.50586610437717,aggression,True
-1.62203539937059e+18,bullying with low aggression,aggression,0.4123061711409329,aggression,False
-1.62203770119204e+18,aggression,normal,0.7833897885159532,normal,False
-1.62203817744675e+18,aggression,bullying with low aggression,0.6949547887260071,bullying with low aggression,False
-1.62204235271308e+18,aggression,aggression,0.47527332581099024,aggression,False
-1.62204511800077e+18,aggression,aggression,0.7473242269036987,aggression,False
-1.6220460677295e+18,aggression,aggression,0.6210719370964005,aggression,False
-1.62204902008359e+18,normal,aggression,0.7766927439322375,aggression,False
-1.62205022569415e+18,normal,aggression,0.6056930808609031,normal,True
-1.62205244197277e+18,aggression,aggression,0.8944966851560953,aggression,False
-1.62205522158418e+18,normal,aggression,0.683613643313727,aggression,False
-1.62205607705878e+18,aggression,aggression,0.8241935010587331,aggression,False
-1.62205636435184e+18,aggression,normal,0.4290881750548397,aggression,True
-1.62205713089846e+18,aggression,bullying with low aggression,0.35277153462806393,normal,True
-1.62205787151178e+18,aggression,normal,0.49662290632367373,normal,False
-1.62205807606406e+18,normal,normal,0.5385088648058395,normal,False
-1.62205837462722e+18,bullying with low aggression,bullying with low aggression,0.4933408528988317,bullying with low aggression,False
-1.62205884080295e+18,aggression,aggression,0.8055010716508653,aggression,False
-1.62205906323546e+18,aggression,normal,0.7972003976265191,normal,False
-1.62205925507453e+18,aggression,aggression,0.5946397435279616,aggression,False
-1.62205989872402e+18,bullying with low aggression,bullying with low aggression,0.6266656282270816,bullying with low aggression,False
-1.62206000566621e+18,aggression,aggression,0.7921127086063356,aggression,False
-1.62206178972581e+18,aggression,aggression,0.7287179353120223,aggression,False
-1.62206388937335e+18,bullying with high aggression,bullying with low aggression,0.44608161501659543,bullying with high aggression,True
-1.62206538221432e+18,bullying with low aggression,aggression,0.9133760389890634,aggression,False
-1.62206588039294e+18,aggression,aggression,0.36455114513894726,normal,True
-1.62206897851979e+18,aggression,aggression,0.7447906772005313,aggression,False
-1.62206909541475e+18,normal,normal,0.5773048109889674,normal,False
-1.62206939726233e+18,aggression,bullying with low aggression,0.46561963198837303,bullying with low aggression,False
-1.6220718968452e+18,aggression,aggression,0.7176208060456006,aggression,False
-1.62207332043794e+18,aggression,aggression,0.6705300192202722,aggression,False
-1.62207466553883e+18,bullying with low aggression,normal,0.4250971017767831,aggression,True
-1.62207496397195e+18,bullying with low aggression,aggression,0.7937784230181937,bullying with low aggression,True
-1.62207556917209e+18,bullying with low aggression,aggression,0.46045799810073457,aggression,False
-1.62207799796787e+18,normal,aggression,0.45697113242337756,aggression,False
-1.62207968599882e+18,bullying with low aggression,bullying with low aggression,0.48558140247783566,normal,True
-1.62208232737435e+18,normal,normal,0.49609625222001574,bullying with low aggression,True
-1.62208292536054e+18,aggression,normal,0.5811752624018419,aggression,True
-1.6220832000457e+18,aggression,aggression,0.5806729062900046,aggression,False
-1.62208334622959e+18,normal,aggression,0.6880792922334166,aggression,False
-1.6220840231567e+18,aggression,normal,0.6253946259347841,normal,False
-1.62208626880794e+18,aggression,aggression,0.8281672146498373,aggression,False
-1.62208673491265e+18,aggression,aggression,0.6886052968118158,bullying with low aggression,True
-1.6220869481848e+18,aggression,aggression,0.5061789815240614,aggression,False
-1.62208814218134e+18,aggression,aggression,0.408188254980164,aggression,False
-1.62208907704155e+18,aggression,aggression,0.4590555064112255,normal,True
-1.62209319905672e+18,aggression,aggression,0.6897737218490816,normal,True
-1.62209337525495e+18,aggression,bullying with low aggression,0.38278299226299356,bullying with low aggression,False
-1.62209373355784e+18,aggression,aggression,0.9587228454497426,aggression,False
-1.62209430619777e+18,aggression,normal,0.790720772321248,normal,False
-1.62209491760968e+18,aggression,aggression,0.8606312609384281,aggression,False
-1.6220962419991e+18,aggression,bullying with low aggression,0.6708610299757577,bullying with low aggression,False
-1.62209768770858e+18,normal,normal,0.48563544408877807,aggression,True
-1.62209871202876e+18,normal,aggression,0.5548457480022566,normal,True
-1.62210011495204e+18,aggression,aggression,0.8100664686145295,aggression,False
-1.62210218296202e+18,aggression,normal,0.5246532203752642,aggression,True
-1.62210793953968e+18,aggression,aggression,0.5577109607129285,normal,True
-1.62210796077526e+18,aggression,aggression,0.6190491540584402,aggression,False
-1.62210824313579e+18,aggression,aggression,0.9077878992342768,aggression,False
-1.62210921158817e+18,aggression,aggression,0.6307935717175931,aggression,False
-1.62210930468074e+18,normal,aggression,0.6678786656301811,aggression,False
-1.62211046185567e+18,aggression,aggression,0.5655120326670785,aggression,False
-1.6221144470063e+18,aggression,normal,0.5717620215810216,normal,False
-1.62211615644947e+18,aggression,aggression,0.744452795419313,aggression,False
-1.6221193230525e+18,aggression,aggression,0.6071665506285068,normal,True
-1.6221210332674e+18,aggression,aggression,0.8816065775104965,aggression,False
-1.62212111768605e+18,aggression,aggression,0.6167210195384889,aggression,False
-1.62212477248537e+18,aggression,aggression,0.810057717205734,aggression,False
-1.62212570172067e+18,bullying with low aggression,normal,0.4578238950332956,aggression,True
-1.62212672732019e+18,aggression,normal,0.9111725250791465,normal,False
-1.62212709402007e+18,aggression,aggression,0.5422682223478311,aggression,False
-1.62212738510868e+18,aggression,aggression,0.6091955876446996,aggression,False
-1.622128860166e+18,normal,normal,0.45059987176156285,aggression,True
-1.62212910085612e+18,aggression,aggression,0.5193086987631282,aggression,False
-1.62213195846041e+18,aggression,aggression,0.9161199154193448,aggression,False
-1.62213765449738e+18,aggression,aggression,0.7434973790875771,aggression,False
-1.6221397825276e+18,aggression,aggression,0.5952940043724474,aggression,False
-1.62215123826239e+18,aggression,aggression,0.7907925375854689,aggression,False
-1.6221525580673e+18,aggression,aggression,0.444275231403668,bullying with low aggression,True
-1.62215257902622e+18,normal,aggression,0.643218997483542,aggression,False
-1.62215414103553e+18,aggression,aggression,0.6329219771273555,aggression,False
-1.62215495168108e+18,aggression,aggression,0.7426693953017833,aggression,False
-1.622155150944e+18,normal,normal,0.7336016126700813,normal,False
-1.62215522506581e+18,aggression,aggression,0.7285204150329196,aggression,False
-1.62216218967825e+18,normal,aggression,0.6017953271319357,aggression,False
-1.6221628565642e+18,aggression,normal,0.6942301389441446,normal,False
-1.62216410697865e+18,aggression,normal,0.4676561359873865,bullying with low aggression,True
-1.62216553569677e+18,aggression,aggression,0.8138852913882452,aggression,False
-1.62216691055631e+18,bullying with low aggression,normal,0.452561079924506,normal,False
-1.622173948573e+18,aggression,normal,0.5765645534904373,normal,False
-1.62217953996621e+18,aggression,aggression,0.9002527050152589,aggression,False
-1.62217990636383e+18,aggression,normal,0.5182368643829603,normal,False
-1.62218079760719e+18,aggression,aggression,0.8114114178080878,aggression,False
-1.62218682917583e+18,aggression,aggression,0.6564893209741078,bullying with low aggression,True
-1.62218704254863e+18,bullying with low aggression,aggression,0.5239947797023735,aggression,False
-1.62218717715205e+18,aggression,aggression,0.7404086805430705,aggression,False
-1.62218773774177e+18,aggression,normal,0.579478337288218,aggression,True
-1.62218851607037e+18,aggression,aggression,0.8407022610949638,aggression,False
-1.62218885501206e+18,aggression,aggression,0.7430392097624038,aggression,False
-1.62219035026458e+18,aggression,aggression,0.6900678526292571,normal,True
-1.62219367373904e+18,normal,aggression,0.6626475209654591,aggression,False
-1.62219483529686e+18,aggression,aggression,0.902501671678408,aggression,False
-1.62219635280039e+18,aggression,bullying with low aggression,0.4653201917170994,bullying with low aggression,False
-1.62219808715323e+18,aggression,aggression,0.8843417801360661,aggression,False
-1.62219953932614e+18,normal,aggression,0.6173401651517674,bullying with low aggression,True
-1.62220023742608e+18,aggression,aggression,0.5307363108621695,bullying with low aggression,True
-1.62220031225677e+18,aggression,aggression,0.6199891304672067,aggression,False
-1.6222034824713e+18,aggression,aggression,0.5486047821369257,aggression,False
-1.62220432111382e+18,normal,aggression,0.5010907720414837,bullying with low aggression,True
-1.62220740832698e+18,bullying with low aggression,aggression,0.8474465176579794,aggression,False
-1.62220950721122e+18,normal,aggression,0.6103197746645171,normal,True
-1.62221169356774e+18,aggression,aggression,0.7241720629749322,aggression,False
-1.6222119744729e+18,aggression,aggression,0.5295805951685363,normal,True
-1.62221242238252e+18,aggression,aggression,0.8485306012615688,aggression,False
-1.62221270444118e+18,aggression,aggression,0.8296843430918984,aggression,False
-1.62221459249052e+18,aggression,normal,0.5826370116148543,normal,False
-1.62221476770739e+18,normal,aggression,0.5400372114441082,bullying with low aggression,True
-1.62221488663268e+18,aggression,aggression,0.77760808921469,aggression,False
-1.62221566837565e+18,aggression,aggression,0.7862302670403257,aggression,False
-1.6222157076634e+18,aggression,aggression,0.6551102017750657,aggression,False
-1.62221778677597e+18,aggression,aggression,0.5672655925832507,normal,True
-1.62221875684272e+18,normal,normal,0.6068566327310339,aggression,True
-1.62221983345344e+18,aggression,normal,0.5760662562910334,normal,False
-1.62222033492026e+18,aggression,aggression,0.9285864185508171,aggression,False
-1.62222095540881e+18,aggression,aggression,0.6307706128071899,aggression,False
-1.62222158206718e+18,normal,normal,0.538912902531017,normal,False
-1.62222321428487e+18,aggression,normal,0.5507755099930887,normal,False
-1.62222516386018e+18,aggression,aggression,0.8526147075130974,aggression,False
-1.62222618058054e+18,aggression,bullying with low aggression,0.3397422927736304,aggression,True
-1.62222775509699e+18,aggression,aggression,0.5544423748796612,aggression,False
-1.62222836812418e+18,aggression,aggression,0.504288875494899,normal,True
-1.62222882758062e+18,aggression,normal,0.710182494559623,normal,False
-1.62223063140388e+18,aggression,aggression,0.6659269122347998,normal,True
-1.62223105343066e+18,normal,aggression,0.7758769912931881,aggression,False
-1.62223147999548e+18,aggression,aggression,0.5924690318142649,normal,True
-1.62223219878183e+18,aggression,normal,0.516347925742124,bullying with low aggression,True
-1.62223312267814e+18,normal,normal,0.7843701403501853,normal,False
-1.62223365735515e+18,normal,normal,0.7775544149574769,normal,False
-1.62223388348266e+18,aggression,aggression,0.765702242550557,aggression,False
-1.62223476168609e+18,normal,aggression,0.6949904613209422,aggression,False
-1.62223494577823e+18,aggression,aggression,0.7347771527516395,aggression,False
-1.62223698811497e+18,aggression,bullying with low aggression,0.4784419452582156,bullying with low aggression,False
-1.62223842959649e+18,aggression,aggression,0.6147623635425418,aggression,False
-1.62223892785463e+18,normal,aggression,0.670196508187475,normal,True
-1.62223933368291e+18,aggression,aggression,0.5645460258744589,aggression,False
-1.62223960941655e+18,aggression,normal,0.43854006779248683,aggression,True
-1.62224120649416e+18,bullying with low aggression,normal,0.33926041714174276,bullying with high aggression,True
-1.62224129416798e+18,normal,bullying with low aggression,0.3760688562768334,aggression,True
-1.62224253078274e+18,normal,normal,0.5471367253564511,aggression,True
-1.62224273983954e+18,normal,aggression,0.8672997021535318,aggression,False
-1.62224495498141e+18,aggression,bullying with low aggression,0.39067468638623676,normal,True
-1.6222453727847e+18,normal,normal,0.6214732021908644,normal,False
-1.6222460337984e+18,aggression,normal,0.659140647509929,normal,False
-1.62224609893174e+18,normal,bullying with low aggression,0.6961168329415613,bullying with low aggression,False
-1.6222464958135e+18,normal,aggression,0.885135198104723,aggression,False
-1.62224681329296e+18,normal,aggression,0.748905644500428,normal,True
-1.62224746001718e+18,normal,aggression,0.453091585275676,aggression,False
-1.62224849697048e+18,normal,aggression,0.7015415311031687,aggression,False
-1.62225033321169e+18,aggression,aggression,0.749673178859996,aggression,False
-1.62225093265733e+18,aggression,normal,0.535512611125969,aggression,True
-1.62225153451086e+18,normal,aggression,0.7406278275475526,aggression,False
-1.62225270191568e+18,bullying with low aggression,normal,0.5746432323812611,normal,False
-1.62225299526934e+18,aggression,aggression,0.5899460758109868,aggression,False
-1.62225415939018e+18,bullying with low aggression,aggression,0.6395614226113935,bullying with low aggression,True
-1.62225598206667e+18,normal,normal,0.7705243127252439,normal,False
-1.62225647328285e+18,normal,bullying with low aggression,0.41887678862008465,bullying with low aggression,False
-1.62225732025516e+18,normal,aggression,0.5559956596217808,aggression,False
-1.62225735132264e+18,aggression,bullying with low aggression,0.48580532255577963,aggression,True
-1.62225809509421e+18,normal,aggression,0.6025216121896305,aggression,False
-1.62225933347924e+18,bullying with low aggression,aggression,0.8324280193927724,aggression,False
-1.62225958679003e+18,normal,aggression,0.8460481899368592,aggression,False
-1.62226118184627e+18,normal,aggression,0.4607239118391421,bullying with low aggression,True
-1.62226118567958e+18,normal,aggression,0.43950796390528096,aggression,False
-1.62226183400576e+18,normal,bullying with low aggression,0.4347994274130609,bullying with low aggression,False
-1.62226305464468e+18,aggression,aggression,0.7734905168136886,aggression,False
-1.62226377447961e+18,bullying with low aggression,aggression,0.9285894950867981,aggression,False
-1.62226384706196e+18,aggression,aggression,0.6511088628664604,normal,True
-1.62226525774071e+18,aggression,aggression,0.7918328603775571,aggression,False
-1.62226572735612e+18,normal,aggression,0.5989923919445945,aggression,False
-1.62226608075531e+18,aggression,aggression,0.8049382524698927,aggression,False
-1.62226646650552e+18,aggression,aggression,0.48253659853589465,normal,True
-1.62226702127775e+18,aggression,normal,0.5990701074723124,aggression,True
-1.62226722992333e+18,bullying with low aggression,bullying with low aggression,0.7676420819807782,bullying with low aggression,False
-1.62226766379476e+18,normal,aggression,0.8969389201483249,aggression,False
-1.62226859667084e+18,aggression,aggression,0.8358576765409377,aggression,False
-1.62226942976894e+18,normal,normal,0.6029048298867841,normal,False
-1.62226962845293e+18,bullying with low aggression,aggression,0.5906930038565712,bullying with high aggression,True
-1.62227188523584e+18,normal,normal,0.5896964963151445,aggression,True
-1.62227200574685e+18,bullying with high aggression,aggression,0.7597767000607556,aggression,False
-1.62227210233303e+18,normal,aggression,0.8265552831555382,aggression,False
-1.62227219290089e+18,normal,normal,0.395512778469334,normal,False
-1.62227296440097e+18,normal,bullying with low aggression,0.37934448393803577,normal,True
-1.62227531438138e+18,normal,aggression,0.8641209473464525,aggression,False
-1.62227543184705e+18,bullying with low aggression,aggression,0.6082814342473688,aggression,False
-1.62227603992894e+18,bullying with high aggression,bullying with low aggression,0.3912101117099294,bullying with low aggression,False
-1.62227684462311e+18,aggression,aggression,0.6260161633741835,aggression,False
-1.62227761180325e+18,bullying with low aggression,normal,0.7246313207643593,normal,False
-1.6222781890693e+18,bullying with high aggression,bullying with low aggression,0.4100079020900837,bullying with low aggression,False
-1.62227823042509e+18,aggression,aggression,0.5850023511992918,aggression,False
-1.62228034815444e+18,normal,normal,0.5961267218573045,normal,False
-1.62228062518811e+18,normal,aggression,0.5901202510510141,aggression,False
-1.62228087163285e+18,normal,normal,0.5604560732524255,normal,False
-1.6222820144969e+18,bullying with low aggression,aggression,0.4596784141621563,aggression,False
-1.62228230177753e+18,normal,normal,0.7408944832481875,normal,False
-1.62228240241537e+18,aggression,aggression,0.46931962383122794,aggression,False
-1.62228258885246e+18,bullying with low aggression,aggression,0.6747794615780596,aggression,False
-1.62228325006755e+18,bullying with low aggression,bullying with low aggression,0.5063630644105007,bullying with low aggression,False
-1.62228608296329e+18,aggression,normal,0.5149823272310123,aggression,True
-1.62228819570141e+18,aggression,aggression,0.6308706682371531,aggression,False
-1.62228868804978e+18,aggression,normal,0.6352960631091616,normal,False
-1.62228939437469e+18,aggression,aggression,0.5501874502326238,aggression,False
-1.62229004973054e+18,aggression,aggression,0.6709685943180095,normal,True
-1.62229093150331e+18,aggression,normal,0.3713099061989628,aggression,True
-1.62229099568454e+18,normal,aggression,0.4307252170207154,normal,True
-1.62229172162625e+18,normal,normal,0.5998451252337118,normal,False
-1.62229566343311e+18,normal,normal,0.7007755981073688,normal,False
-1.62229577030002e+18,normal,aggression,0.6769248292478245,aggression,False
-1.62229619492273e+18,aggression,aggression,0.7140409826731444,aggression,False
-1.62229633812885e+18,aggression,normal,0.4463365461113674,normal,False
-1.62229700236398e+18,bullying with low aggression,aggression,0.6452741216780653,aggression,False
-1.62229798404933e+18,normal,normal,0.6019403912819439,normal,False
-1.62229861860966e+18,aggression,aggression,0.8469938746907162,aggression,False
-1.62229965526991e+18,bullying with low aggression,aggression,0.5880690287281726,aggression,False
-1.62230047915685e+18,normal,aggression,0.6706881053857037,aggression,False
-1.62230052286572e+18,normal,aggression,0.9057753754061113,aggression,False
-1.62230113335927e+18,aggression,aggression,0.8588694142068912,aggression,False
-1.62230220533519e+18,aggression,aggression,0.46850550322685247,aggression,False
-1.62230239144509e+18,aggression,normal,0.6042623150814971,normal,False
-1.62230241556657e+18,bullying with low aggression,bullying with low aggression,0.4054242337911227,normal,True
-1.62230293428844e+18,normal,aggression,0.651575066345487,normal,True
-1.62230354137621e+18,normal,aggression,0.5531416285628447,normal,True
-1.62230409681108e+18,normal,aggression,0.7656752187305406,normal,True
-1.62230488394802e+18,bullying with low aggression,aggression,0.5726908679656443,aggression,False
-1.62230567550097e+18,aggression,normal,0.34875366907553507,bullying with low aggression,True
-1.62230626453237e+18,normal,aggression,0.6086012786877726,aggression,False
-1.62230659084099e+18,bullying with low aggression,normal,0.7487705951455967,aggression,True
-1.62230660966905e+18,normal,aggression,0.4852222993096984,aggression,False
-1.62230750712848e+18,bullying with low aggression,aggression,0.8519383457114783,aggression,False
-1.62230848686328e+18,normal,normal,0.8209640141638573,normal,False
-1.6223089689273e+18,bullying with low aggression,aggression,0.6553399694170056,aggression,False
-1.62231036744247e+18,normal,aggression,0.40872373251251204,aggression,False
-1.62231079200689e+18,aggression,aggression,0.8274991624533297,aggression,False
-1.62231234380263e+18,normal,normal,0.6460415029475501,normal,False
-1.62231368388693e+18,bullying with low aggression,aggression,0.8140033127949347,aggression,False
-1.6223138651355e+18,aggression,normal,0.6729562863850207,normal,False
-1.62231582328406e+18,aggression,normal,0.47841049319453394,normal,False
-1.62231623495081e+18,aggression,aggression,0.702457384055173,aggression,False
-1.62231841878231e+18,bullying with high aggression,aggression,0.7700631710104248,aggression,False
-1.62231843574826e+18,normal,aggression,0.6902404278084671,normal,True
-1.62232027174602e+18,bullying with low aggression,aggression,0.7238958797693811,aggression,False
-1.62232062221812e+18,aggression,aggression,0.6104265793790662,aggression,False
-1.62232101751854e+18,aggression,aggression,0.4595576879510296,aggression,False
-1.62232162675795e+18,bullying with low aggression,aggression,0.6232798815365652,normal,True
-1.6223222861319e+18,aggression,normal,0.4820704534577305,normal,False
-1.6223230612351e+18,aggression,aggression,0.5776938029509994,aggression,False
-1.62232363167712e+18,normal,aggression,0.6202143416531893,normal,True
-1.62232504375276e+18,bullying with high aggression,aggression,0.735431028953782,aggression,False
-1.62232645861706e+18,bullying with high aggression,aggression,0.6678524815714103,aggression,False
-1.62232698810188e+18,bullying with low aggression,aggression,0.592446869465039,aggression,False
-1.62232701300755e+18,bullying with high aggression,bullying with low aggression,0.41634396312956773,bullying with low aggression,False
-1.62232707452972e+18,normal,bullying with low aggression,0.40189223230604737,bullying with low aggression,False
-1.62232737234223e+18,bullying with high aggression,bullying with low aggression,0.42968772410273864,aggression,True
-1.62232741267466e+18,bullying with low aggression,aggression,0.445503877576112,aggression,False
-1.622327419352e+18,normal,normal,0.4726828187067757,aggression,True
-1.62232759128909e+18,normal,aggression,0.6186999794142938,aggression,False
-1.6223282870317e+18,normal,normal,0.7960908426807902,bullying with low aggression,True
-1.62232846049125e+18,normal,aggression,0.4443429700370265,normal,True
-1.62233127678601e+18,normal,aggression,0.4594852732466446,normal,True
-1.62233280631037e+18,bullying with low aggression,aggression,0.7739542942368655,aggression,False
-1.62233314665718e+18,normal,aggression,0.4842879448803951,aggression,False
-1.62233314949662e+18,normal,aggression,0.5993365139490778,aggression,False
-1.62233315726036e+18,normal,aggression,0.885485942304005,aggression,False
-1.62233343566978e+18,bullying with high aggression,bullying with low aggression,0.6203164630053265,bullying with low aggression,False
-1.62233377999306e+18,aggression,aggression,0.8654302921976728,aggression,False
-1.62233536827949e+18,aggression,aggression,0.6875770165617894,aggression,False
-1.62233601018392e+18,bullying with low aggression,aggression,0.5057401357400454,aggression,False
-1.62233609319338e+18,bullying with high aggression,aggression,0.44734097858333316,aggression,False
-1.62233643024793e+18,normal,normal,0.70126178216738,normal,False
-1.6223369708308e+18,aggression,aggression,0.48426245435679943,aggression,False
-1.62233738425915e+18,bullying with high aggression,aggression,0.7165584302398673,aggression,False
-1.62233759258167e+18,aggression,normal,0.4595004989704228,normal,False
-1.62233808791214e+18,bullying with low aggression,aggression,0.47228842523653125,aggression,False
-1.62233951732259e+18,bullying with high aggression,aggression,0.686387972051994,aggression,False
-1.62234038731352e+18,bullying with low aggression,aggression,0.6831943309337296,bullying with low aggression,True
-1.62234153868344e+18,aggression,aggression,0.6914764432910177,aggression,False
-1.62234252608552e+18,normal,aggression,0.5147796385140454,normal,True
-1.62234365037736e+18,bullying with low aggression,aggression,0.9011671940020566,aggression,False
-1.6223437763573e+18,normal,normal,0.6488674288546632,normal,False
-1.62234402964293e+18,bullying with low aggression,normal,0.7291091838012908,normal,False
-1.62235067671298e+18,aggression,aggression,0.7961296122263487,aggression,False
-1.62235230328082e+18,normal,aggression,0.45152745477018386,normal,True
-1.62235246241275e+18,bullying with high aggression,bullying with low aggression,0.41351961601187776,aggression,True
-1.62235374565157e+18,normal,aggression,0.4273659584659192,bullying with low aggression,True
-1.62235379600837e+18,normal,aggression,0.5172478430270653,aggression,False
-1.62235426309867e+18,normal,aggression,0.8495243754332024,aggression,False
-1.62235517562821e+18,aggression,bullying with low aggression,0.4354821798820551,aggression,True
-1.62235614605604e+18,normal,aggression,0.8355036433142625,aggression,False
-1.62235889681473e+18,normal,aggression,0.6566009600317582,aggression,False
-1.62235963623696e+18,bullying with low aggression,normal,0.6480609479405062,aggression,True
-1.6223598418588e+18,normal,aggression,0.8040530302182977,aggression,False
-1.62236102931213e+18,normal,aggression,0.695446643058185,normal,True
-1.62236211143427e+18,normal,aggression,0.6793730483428259,aggression,False
-1.62236230260241e+18,normal,aggression,0.5667252745334971,aggression,False
-1.6223629435589e+18,normal,normal,0.47001715118776943,bullying with low aggression,True
-1.62236485853553e+18,normal,normal,0.5072031945102233,normal,False
-1.62236564326909e+18,aggression,aggression,0.7505802907157287,aggression,False
-1.6223673314637e+18,normal,aggression,0.7920448543134567,aggression,False
-1.62236739724706e+18,normal,normal,0.6140328238803077,normal,False
-1.62236740892411e+18,normal,aggression,0.6338974917302963,bullying with low aggression,True
-1.62236866191786e+18,normal,aggression,0.8124624360278998,aggression,False
-1.62236927010473e+18,bullying with high aggression,aggression,0.5682283527901938,bullying with low aggression,True
-1.62236947838966e+18,bullying with low aggression,aggression,0.5261733857030614,normal,True
-1.62237075481687e+18,normal,normal,0.8541951731848106,normal,False
-1.62237234127872e+18,normal,aggression,0.5603234038343017,aggression,False
-1.62237406949974e+18,normal,aggression,0.9068274454242871,aggression,False
-1.62237483445276e+18,aggression,aggression,0.6158571787109315,aggression,False
-1.62237508077998e+18,normal,aggression,0.701834628083194,aggression,False
-1.62237526892813e+18,bullying with low aggression,bullying with low aggression,0.6936995814660015,bullying with low aggression,False
-1.62237610181197e+18,normal,aggression,0.563303280054486,bullying with low aggression,True
-1.62237682418859e+18,normal,aggression,0.522276137702498,bullying with low aggression,True
-1.62237808862034e+18,normal,aggression,0.5184376264037568,aggression,False
-1.62237812481287e+18,normal,aggression,0.7477486118346552,aggression,False
-1.62237880611071e+18,aggression,aggression,0.9056702227005532,aggression,False
-1.62237923265869e+18,aggression,aggression,0.6706744811223133,aggression,False
-1.62237944944984e+18,normal,aggression,0.6292175062815041,aggression,False
-1.6223813453883e+18,normal,aggression,0.8486255198236922,aggression,False
-1.62238184463635e+18,aggression,aggression,0.8696339655050418,aggression,False
-1.62238423480261e+18,bullying with low aggression,aggression,0.6657953349004171,aggression,False
+1622384234802609920,bullying with low aggression,aggression,0.6265451667263058,aggression,False
+1622381844636349952,aggression,aggression,0.8681216791419016,aggression,False
+1622381345388300032,normal,aggression,0.7545184259355079,aggression,False
+1622379449449840128,normal,aggression,0.6477580994982153,aggression,False
+1622379232658690048,aggression,aggression,0.6316778782918885,aggression,False
+1622378806110710016,aggression,aggression,0.8970617203866048,aggression,False
+1622378124812869888,normal,aggression,0.7723240121903421,aggression,False
+1622378088620339968,normal,aggression,0.4884709085445513,aggression,False
+1622376824188590080,normal,aggression,0.5599086273852274,bullying with low aggression,True
+1622376101811970048,normal,aggression,0.5348747672917241,bullying with low aggression,True
+1622375268928130048,bullying with low aggression,bullying with low aggression,0.6134019851949148,bullying with low aggression,False
+1622375080779980032,normal,aggression,0.7046757690537319,aggression,False
+1622374834452760064,aggression,aggression,0.6112736379405815,aggression,False
+1622374069499739904,normal,aggression,0.9352416094028306,aggression,False
+1622372341278720000,normal,aggression,0.6390155194006122,aggression,False
+1622370754816869888,normal,normal,0.7839287789686138,normal,False
+1622369478389659904,bullying with low aggression,normal,0.6464244540809723,normal,False
+1622369270104730112,bullying with high aggression,aggression,0.6287416320890525,bullying with low aggression,True
+1622368661917860096,normal,aggression,0.7867937906284481,aggression,False
+1622367408924110080,normal,aggression,0.5365688020423302,bullying with low aggression,True
+1622367397247059968,normal,normal,0.5786951550980478,normal,False
+1622367331463699968,normal,aggression,0.7654363071002913,aggression,False
+1622365643269090048,aggression,aggression,0.6894897269181778,aggression,False
+1622364858535529984,normal,normal,0.4990803224391523,normal,False
+1622362943558899968,normal,normal,0.38027865224435986,bullying with low aggression,True
+1622362302602409984,normal,aggression,0.6270421917333295,aggression,False
+1622362111434269952,normal,aggression,0.7037635709207305,aggression,False
+1622361029312130048,normal,aggression,0.7118014853236431,normal,True
+1622359841858800128,normal,aggression,0.8222006279252915,aggression,False
+1622359636236960000,bullying with low aggression,normal,0.6504983663572226,aggression,True
+1622358896814729984,normal,aggression,0.630295379609387,aggression,False
+1622356146056039936,normal,aggression,0.7451926448724251,aggression,False
+1622355175628209920,aggression,bullying with low aggression,0.4112774943949615,aggression,True
+1622354263098670080,normal,aggression,0.8034587096206334,aggression,False
+1622353796008369920,normal,aggression,0.5787270508934949,aggression,False
+1622353745651569920,normal,aggression,0.40487603931184385,aggression,False
+1622352462412750080,bullying with high aggression,aggression,0.427585096177944,aggression,False
+1622352303280819968,normal,aggression,0.5040460481344857,normal,True
+1622350676712979968,aggression,aggression,0.7722318612403167,aggression,False
+1622344029642929920,bullying with low aggression,normal,0.7279143864488252,normal,False
+1622343776357299968,normal,normal,0.5804265170330835,normal,False
+1622343650377359872,bullying with low aggression,aggression,0.8548208663741556,aggression,False
+1622342526085519872,normal,aggression,0.5182734198444475,normal,True
+1622341538683440128,aggression,aggression,0.7192570863448218,aggression,False
+1622340387313520128,bullying with low aggression,aggression,0.5748906635053104,bullying with low aggression,True
+1622339517322589952,bullying with high aggression,aggression,0.6736090844896281,aggression,False
+1622338087912140032,bullying with low aggression,aggression,0.4827632921448278,aggression,False
+1622337592581669888,aggression,normal,0.5616122884874475,normal,False
+1622337384259150080,bullying with high aggression,aggression,0.69618294883121,aggression,False
+1622336970830799872,aggression,aggression,0.5215132776410971,aggression,False
+1622336430247930112,normal,normal,0.6624296938794858,normal,False
+1622336093193380096,bullying with high aggression,aggression,0.473980749737117,aggression,False
+1622336010183920128,bullying with low aggression,aggression,0.5227910997419651,aggression,False
+1622335368279490048,aggression,aggression,0.6216447128658907,aggression,False
+1622333779993060096,aggression,aggression,0.8616609139927113,aggression,False
+1622333435669779968,bullying with high aggression,bullying with low aggression,0.625967274709515,bullying with low aggression,False
+1622333157260359936,normal,aggression,0.8886682390263712,aggression,False
+1622333149496620032,normal,aggression,0.5610505041842889,aggression,False
+1622333146657179904,normal,aggression,0.5011162422484873,aggression,False
+1622332806310370048,bullying with low aggression,aggression,0.7797679456649689,aggression,False
+1622331276786010112,normal,aggression,0.4632421856063303,normal,True
+1622328460491249920,normal,normal,0.4270995135118594,normal,False
+1622328287031699968,normal,normal,0.7266746210933128,bullying with low aggression,True
+1622327591289090048,normal,aggression,0.6351716747166193,aggression,False
+1622327419352000000,normal,normal,0.5129043267702111,aggression,True
+1622327412674660096,bullying with low aggression,aggression,0.477860204793874,aggression,False
+1622327372342230016,bullying with high aggression,aggression,0.4470461857132091,aggression,False
+1622327074529720064,normal,aggression,0.3827918336814702,bullying with low aggression,True
+1622327013007549952,bullying with high aggression,bullying with low aggression,0.35237798346799887,bullying with low aggression,False
+1622326988101880064,bullying with low aggression,aggression,0.5706314904171899,aggression,False
+1622326458617060096,bullying with high aggression,aggression,0.6649661000287423,aggression,False
+1622325043752760064,bullying with high aggression,aggression,0.6830683690353487,aggression,False
+1622323631677120000,normal,aggression,0.6184156550552016,aggression,False
+1622323061235099904,aggression,aggression,0.5266015544590835,aggression,False
+1622322286131899904,aggression,normal,0.524543237770986,normal,False
+1622321626757949952,bullying with low aggression,aggression,0.6420663178738023,normal,True
+1622321017518540032,aggression,aggression,0.5903717860874937,aggression,False
+1622320622218119936,aggression,aggression,0.5615694329509897,aggression,False
+1622320271746020096,bullying with low aggression,aggression,0.6965228599849442,aggression,False
+1622318435748260096,normal,aggression,0.6806722200944153,normal,True
+1622318418782309888,bullying with high aggression,aggression,0.7267337207013697,aggression,False
+1622316234950810112,aggression,aggression,0.6734130529966449,aggression,False
+1622315823284059904,aggression,normal,0.4390894248099265,normal,False
+1622313865135500032,aggression,normal,0.6602666013895746,normal,False
+1622313683886929920,bullying with low aggression,aggression,0.8416122888147306,aggression,False
+1622312343802629888,normal,normal,0.5986252766355283,normal,False
+1622310792006889984,aggression,aggression,0.8152345762938359,aggression,False
+1622310367442469888,normal,bullying with low aggression,0.4657677618930565,aggression,True
+1622308968927300096,bullying with low aggression,aggression,0.705757834558604,aggression,False
+1622308486863280128,normal,normal,0.7666777015564726,normal,False
+1622307507128480000,bullying with low aggression,aggression,0.8350348441957179,aggression,False
+1622306609669050112,normal,aggression,0.44551521284169593,aggression,False
+1622306590840989952,bullying with low aggression,normal,0.7177681155341873,aggression,True
+1622306264532369920,normal,aggression,0.539948742089378,aggression,False
+1622305675500969984,aggression,normal,0.4287063173163345,bullying with low aggression,True
+1622304883948019968,bullying with low aggression,aggression,0.6139913077286562,aggression,False
+1622304096811079936,normal,aggression,0.7429827676237996,normal,True
+1622303541376209920,normal,aggression,0.5009315541144638,normal,True
+1622302934288440064,normal,aggression,0.6886497080232777,normal,True
+1622302415566569984,bullying with low aggression,aggression,0.4761274067896225,normal,True
+1622302391445090048,aggression,normal,0.5042774796519068,normal,False
+1622302205335190016,aggression,aggression,0.4852465461567672,aggression,False
+1622301133359269888,aggression,aggression,0.8374613114238264,aggression,False
+1622300522865720064,normal,aggression,0.8940419893226201,aggression,False
+1622300479156849920,normal,aggression,0.6453788955976644,aggression,False
+1622299655269910016,bullying with low aggression,aggression,0.510385954386103,aggression,False
+1622298618609659904,aggression,aggression,0.8833066453413787,aggression,False
+1622297984049329920,normal,normal,0.5396500820271627,aggression,True
+1622297002363980032,bullying with low aggression,aggression,0.7156726084242038,aggression,False
+1622296338128849920,aggression,aggression,0.45201862780295854,normal,True
+1622296194922729984,aggression,aggression,0.6731799501934879,aggression,False
+1622295770300019968,normal,aggression,0.6335228519336209,aggression,False
+1622295663433110016,normal,normal,0.574917852531566,normal,False
+1622291721626249984,normal,normal,0.5553607338709142,normal,False
+1622290995684539904,normal,aggression,0.4313544044526745,aggression,False
+1622290931503310080,aggression,normal,0.45336403113760004,aggression,True
+1622290049730540032,aggression,aggression,0.6803520562219985,normal,True
+1622289394374690048,aggression,aggression,0.4523145079248013,aggression,False
+1622288688049779968,aggression,normal,0.5433893238270203,normal,False
+1622288195701410048,aggression,aggression,0.519857447640068,bullying with low aggression,True
+1622286082963290112,aggression,normal,0.432943479946121,aggression,True
+1622283250067549952,bullying with low aggression,bullying with low aggression,0.6295682846895351,bullying with low aggression,False
+1622282588852460032,bullying with low aggression,aggression,0.5627965689739681,aggression,False
+1622282402415369984,aggression,aggression,0.5481237862769355,aggression,False
+1622282301777530112,normal,normal,0.6653413642643821,normal,False
+1622282014496900096,bullying with low aggression,aggression,0.4394810745920101,aggression,False
+1622280871632849920,normal,normal,0.5272819890211669,normal,False
+1622280625188110080,normal,aggression,0.5646237659699457,aggression,False
+1622280348154439936,normal,normal,0.579176261976823,normal,False
+1622278230425090048,aggression,aggression,0.6230066392058152,aggression,False
+1622278189069299968,bullying with high aggression,aggression,0.3843396118790512,bullying with high aggression,True
+1622277611803249920,bullying with low aggression,normal,0.7040131355353737,normal,False
+1622276844623109888,aggression,aggression,0.6806264261972206,aggression,False
+1622276039928940032,bullying with high aggression,aggression,0.39283995673755795,bullying with low aggression,True
+1622275431847049984,bullying with low aggression,aggression,0.6262821403987638,aggression,False
+1622275314381380096,normal,aggression,0.785454687519451,aggression,False
+1622272964400969984,normal,bullying with low aggression,0.4167993412502038,normal,True
+1622272192900890112,normal,normal,0.40194924513625657,normal,False
+1622272102333029888,normal,aggression,0.862292539375958,aggression,False
+1622272005746850048,bullying with high aggression,aggression,0.7405883095896478,aggression,False
+1622271885235840000,normal,normal,0.49979919641215353,aggression,True
+1622269628452930048,bullying with low aggression,aggression,0.5636940333283762,bullying with high aggression,True
+1622269429768940032,normal,normal,0.6145392147815331,normal,False
+1622268596670840064,aggression,aggression,0.7881630146027035,aggression,False
+1622267663794759936,normal,aggression,0.8841239978286465,aggression,False
+1622267229923330048,bullying with low aggression,bullying with low aggression,0.6732577703045977,bullying with low aggression,False
+1622267021277750016,aggression,normal,0.4618422743309727,aggression,True
+1622266466505520128,aggression,aggression,0.4443676718777975,aggression,False
+1622266080755310080,aggression,aggression,0.7356564699272039,aggression,False
+1622265727356120064,normal,aggression,0.5066464334552191,aggression,False
+1622265257740709888,aggression,aggression,0.778286868418579,aggression,False
+1622263847061959936,aggression,aggression,0.698735736804953,aggression,False
+1622263774479610112,bullying with low aggression,aggression,0.9047929197661847,aggression,False
+1622263054644679936,aggression,aggression,0.7582288412964503,aggression,False
+1622261834005760000,normal,bullying with low aggression,0.4303261863673808,bullying with low aggression,False
+1622261185679579904,normal,aggression,0.4301700871142898,aggression,False
+1622261181846269952,normal,aggression,0.4903406225941203,bullying with low aggression,True
+1622259586790030080,normal,aggression,0.7756987402505089,aggression,False
+1622259333479239936,bullying with low aggression,aggression,0.7883140465911332,aggression,False
+1622258095094210048,normal,aggression,0.5574550293857888,aggression,False
+1622257351322639872,aggression,bullying with low aggression,0.43499244109036056,aggression,True
+1622257320255160064,normal,aggression,0.4923676458874288,aggression,False
+1622256473282850048,normal,bullying with low aggression,0.4102812269709547,bullying with low aggression,False
+1622255982066670080,normal,normal,0.6781331198017904,normal,False
+1622254159390180096,bullying with low aggression,aggression,0.6291517802437884,bullying with low aggression,True
+1622252995269339904,aggression,aggression,0.6033536631398002,aggression,False
+1622252701915680000,bullying with low aggression,normal,0.5612030425336544,aggression,True
+1622251534510860032,normal,aggression,0.6400594351220878,aggression,False
+1622250932657329920,aggression,aggression,0.5896884998969484,aggression,False
+1622250333211689984,aggression,aggression,0.6737752060501667,aggression,False
+1622248496970480128,normal,aggression,0.7211487126666276,aggression,False
+1622247460017179904,normal,bullying with low aggression,0.4066956792096126,aggression,True
+1622246813292960000,normal,aggression,0.7933906922527694,aggression,False
+1622246495813499904,normal,aggression,0.8493191759439028,aggression,False
+1622246098931739904,normal,bullying with low aggression,0.5930630630411707,bullying with low aggression,False
+1622246033798400000,aggression,normal,0.6799964646594387,normal,False
+1622245372784699904,normal,aggression,0.47014506225132213,normal,True
+1622244954981410048,aggression,aggression,0.3383046527811761,normal,True
+1622242739839539968,normal,aggression,0.840662777107166,aggression,False
+1622242530782739968,normal,normal,0.5060876392536832,aggression,True
+1622241294167980032,normal,normal,0.38233445544355577,aggression,True
+1622241206494159872,bullying with low aggression,aggression,0.3411991831522882,bullying with high aggression,True
+1622239609416549888,aggression,normal,0.3993937463000826,aggression,True
+1622239333682909952,aggression,aggression,0.5581436164828557,aggression,False
+1622238927854629888,normal,aggression,0.5781805081942203,normal,True
+1622238429596489984,aggression,aggression,0.4263917663077476,aggression,False
+1622236988114970112,aggression,bullying with low aggression,0.4114817162845402,bullying with low aggression,False
+1622234945778230016,aggression,aggression,0.7053808080572217,aggression,False
+1622234761686089984,normal,aggression,0.6923095548180875,aggression,False
+1622233883482660096,aggression,aggression,0.7764741169556164,aggression,False
+1622233657355150080,normal,normal,0.6699048781006255,normal,False
+1622233122678139904,normal,normal,0.7415377903328049,normal,False
+1622232198781829888,aggression,normal,0.4826495557647543,bullying with low aggression,True
+1622231479995480064,aggression,aggression,0.7132112670055161,normal,True
+1622231053430660096,normal,aggression,0.7626758277471579,aggression,False
+1622230631403879936,aggression,aggression,0.6632543498873403,normal,True
+1622228827580620032,aggression,normal,0.6533014773989196,normal,False
+1622228368124179968,aggression,aggression,0.5268190857680841,normal,True
+1622227755096989952,aggression,aggression,0.6217436822511793,aggression,False
+1622226180580539904,aggression,aggression,0.37696465758930864,aggression,False
+1622225163860179968,aggression,aggression,0.8295282478808897,aggression,False
+1622223214284869888,aggression,normal,0.5367016026857215,normal,False
+1622221582067180032,normal,normal,0.6844379264708815,normal,False
+1622220955408809984,aggression,aggression,0.671192375027678,aggression,False
+1622220334920260096,aggression,aggression,0.9518257451759534,aggression,False
+1622219833453440000,aggression,normal,0.6257661307704462,normal,False
+1622218756842720000,normal,normal,0.6326588580208133,aggression,True
+1622217786775970048,aggression,aggression,0.6251046103659015,normal,True
+1622215707663399936,aggression,aggression,0.7146225976238597,aggression,False
+1622215668375650048,aggression,aggression,0.8010205993435064,aggression,False
+1622214886632679936,aggression,aggression,0.830747548480845,aggression,False
+1622214767707389952,normal,aggression,0.5613941167458014,bullying with low aggression,True
+1622214592490520064,aggression,normal,0.5120754328579779,aggression,True
+1622212704441179904,aggression,aggression,0.8079959721339698,aggression,False
+1622212422382520064,aggression,aggression,0.787047661095548,aggression,False
+1622211974472900096,aggression,aggression,0.5726801085722797,aggression,False
+1622211693567739904,aggression,aggression,0.6358403387616359,aggression,False
+1622209507211219968,normal,aggression,0.5726864302065066,normal,True
+1622207408326980096,bullying with low aggression,aggression,0.7320910743409249,aggression,False
+1622204321113819904,normal,aggression,0.5184469222969463,bullying with low aggression,True
+1622203482471300096,aggression,aggression,0.5986900377588091,aggression,False
+1622200312256770048,aggression,aggression,0.5873770414113174,aggression,False
+1622200237426080000,aggression,aggression,0.5197379832508509,bullying with low aggression,True
+1622199539326139904,normal,aggression,0.5315793609335702,bullying with low aggression,True
+1622198087153230080,aggression,aggression,0.8588056848192681,aggression,False
+1622196352800389888,aggression,bullying with low aggression,0.40540169764871137,bullying with low aggression,False
+1622194835296859904,aggression,aggression,0.8656341254307353,aggression,False
+1622193673739040000,normal,aggression,0.7189354611067452,aggression,False
+1622190350264580096,aggression,aggression,0.7233606587603516,normal,True
+1622188855012059904,aggression,aggression,0.7799721373392655,aggression,False
+1622188516070370048,aggression,aggression,0.8425989670385589,aggression,False
+1622187737741769984,aggression,normal,0.5623603805751484,aggression,True
+1622187177152049920,aggression,aggression,0.7929463658929192,aggression,False
+1622187042548630016,bullying with low aggression,aggression,0.5461504769358045,aggression,False
+1622186829175830016,aggression,aggression,0.6617835393436063,bullying with low aggression,True
+1622180797607190016,aggression,aggression,0.7488387962925893,aggression,False
+1622179906363830016,aggression,normal,0.5086781363209127,normal,False
+1622179539966210048,aggression,aggression,0.881079882300758,aggression,False
+1622173948572999936,aggression,normal,0.48809690779715786,normal,False
+1622166910556310016,bullying with low aggression,normal,0.4824915245848215,normal,False
+1622165535696770048,aggression,aggression,0.7927789023939708,aggression,False
+1622164106978650112,aggression,normal,0.5400876829106558,bullying with low aggression,True
+1622162856564199936,aggression,normal,0.6615887395793771,normal,False
+1622162189678249984,normal,aggression,0.5590477836217934,aggression,False
+1622155225065809920,aggression,aggression,0.758974409927022,aggression,False
+1622155150944000000,normal,normal,0.7857154889489064,normal,False
+1622154951681080064,aggression,aggression,0.7285426924390167,aggression,False
+1622154141035529984,aggression,aggression,0.6251229789665065,aggression,False
+1622152579026220032,normal,aggression,0.6395004606646968,aggression,False
+1622152558067300096,aggression,aggression,0.4399109568385882,bullying with low aggression,True
+1622151238262390016,aggression,aggression,0.6477127666029394,aggression,False
+1622139782527600128,aggression,aggression,0.6656750568485941,aggression,False
+1622137654497380096,aggression,aggression,0.7291205440539685,aggression,False
+1622131958460410112,aggression,aggression,0.8786595021128198,aggression,False
+1622129100856120064,aggression,aggression,0.6084713342528445,aggression,False
+1622128860166000128,normal,normal,0.41248343618968164,aggression,True
+1622127385108679936,aggression,aggression,0.5844024765138649,aggression,False
+1622127094020069888,aggression,aggression,0.5851535852673349,aggression,False
+1622126727320189952,aggression,normal,0.8674868632765826,normal,False
+1622125701720669952,bullying with low aggression,normal,0.4871091764511923,aggression,True
+1622124772485370112,aggression,aggression,0.824956618217212,aggression,False
+1622121117686050048,aggression,aggression,0.5844126005339514,aggression,False
+1622121033267399936,aggression,aggression,0.8957780311469232,aggression,False
+1622119323052499968,aggression,aggression,0.5916808333109383,normal,True
+1622116156449469952,aggression,aggression,0.6964265208912412,aggression,False
+1622114447006299904,aggression,normal,0.4786009199745967,normal,False
+1622110461855670016,aggression,aggression,0.5244066747224752,aggression,False
+1622109304680740096,normal,aggression,0.6623877815458841,aggression,False
+1622109211588169984,aggression,aggression,0.6659550444612584,aggression,False
+1622108243135790080,aggression,aggression,0.9150069758815478,aggression,False
+1622107960775259904,aggression,aggression,0.6354160518757119,aggression,False
+1622107939539680000,aggression,aggression,0.5074519929860871,normal,True
+1622102182962020096,aggression,aggression,0.6327016515286753,aggression,False
+1622100114952039936,aggression,aggression,0.7667168702875122,aggression,False
+1622098712028760064,normal,aggression,0.5712112979322015,normal,True
+1622097687708580096,normal,aggression,0.5054509863569969,aggression,False
+1622096241999099904,aggression,bullying with low aggression,0.6451467684635586,bullying with low aggression,False
+1622094917609679872,aggression,aggression,0.8473171646765992,aggression,False
+1622094306197769984,aggression,normal,0.7712032828339137,normal,False
+1622093733557839872,aggression,aggression,0.9580745802433654,aggression,False
+1622093375254949888,aggression,aggression,0.3490518146130006,normal,True
+1622093199056719872,aggression,aggression,0.740376856198331,normal,True
+1622089077041550080,aggression,aggression,0.5533041623528357,normal,True
+1622088142181339904,aggression,aggression,0.4167025085380878,aggression,False
+1622086948184800000,aggression,aggression,0.5633481364683199,aggression,False
+1622086734912649984,aggression,aggression,0.6222337583827916,bullying with low aggression,True
+1622086268807940096,aggression,aggression,0.766691783679501,aggression,False
+1622084023156699904,aggression,normal,0.5612315824522891,normal,False
+1622083346229590016,normal,aggression,0.6817659634345874,aggression,False
+1622083200045700096,aggression,aggression,0.5712813978967212,aggression,False
+1622082925360539904,aggression,normal,0.6150722268180686,aggression,True
+1622082327374350080,normal,normal,0.6185994568070209,normal,False
+1622079685998820096,bullying with low aggression,bullying with low aggression,0.4633766078209934,aggression,True
+1622077997967869952,normal,aggression,0.4187164311243557,aggression,False
+1622075569172090112,bullying with low aggression,aggression,0.4450711076394872,aggression,False
+1622074963971950080,bullying with low aggression,aggression,0.6749371566859695,aggression,False
+1622074665538830080,bullying with low aggression,normal,0.3927840062032487,aggression,True
+1622073320437939968,aggression,aggression,0.7367725118318722,aggression,False
+1622071896845199872,aggression,aggression,0.7210375126043442,aggression,False
+1622069397262330112,aggression,bullying with low aggression,0.4502687785017149,bullying with low aggression,False
+1622069095414749952,normal,normal,0.5577375138817308,normal,False
+1622068978519790080,aggression,aggression,0.6768670601079568,aggression,False
+1622065880392940032,aggression,aggression,0.38230127165733474,normal,True
+1622065382214320128,bullying with low aggression,aggression,0.889165491724959,aggression,False
+1622063889373349888,bullying with high aggression,bullying with high aggression,0.4001094881552834,bullying with high aggression,False
+1622061789725809920,aggression,aggression,0.6811323910922954,aggression,False
+1622060005666210048,aggression,aggression,0.6951210398546247,aggression,False
+1622059898724019968,bullying with low aggression,bullying with low aggression,0.7282536434519755,bullying with low aggression,False
+1622059255074530048,aggression,aggression,0.5248453075449464,aggression,False
+1622059063235460096,aggression,normal,0.7093940862113349,normal,False
+1622058840802949888,aggression,aggression,0.7780793314427288,aggression,False
+1622058374627219968,bullying with low aggression,bullying with low aggression,0.508339243551782,bullying with low aggression,False
+1622058076064059904,normal,normal,0.5244275523546883,normal,False
+1622057871511780096,aggression,normal,0.44478990267280333,normal,False
+1622057130898459904,aggression,aggression,0.39183021705547005,normal,True
+1622056364351840000,aggression,aggression,0.4956919119693416,aggression,False
+1622056077058779904,aggression,aggression,0.7899614330857027,aggression,False
+1622055221584179968,normal,aggression,0.5845295515494503,aggression,False
+1622052441972770048,aggression,aggression,0.9044938830833517,aggression,False
+1622050225694149888,normal,aggression,0.682275733582628,aggression,False
+1622049020083589888,normal,aggression,0.7876064853736082,aggression,False
+1622046067729499904,aggression,aggression,0.5986610857954269,aggression,False
+1622045118000770048,aggression,aggression,0.7005551995635643,aggression,False
+1622042352713080064,aggression,aggression,0.48293840925598924,aggression,False
+1622038177446749952,aggression,bullying with low aggression,0.6622982197270831,bullying with low aggression,False
+1622037701192039936,aggression,normal,0.7587445132361038,normal,False
+1622035399370589952,bullying with low aggression,aggression,0.514054821283026,aggression,False
+1622035116435399936,aggression,aggression,0.5226534159888879,aggression,False
+1622033574894439936,bullying with low aggression,aggression,0.681206615471129,aggression,False
+1622032587060549888,bullying with low aggression,bullying with low aggression,0.5239002366583368,bullying with low aggression,False
+1622031741518070016,aggression,aggression,0.8419951374713499,aggression,False
+1622031739726990080,aggression,aggression,0.4645810364790838,aggression,False
+1622030812509270016,aggression,aggression,0.4304196269154783,bullying with low aggression,True
+1622030772847899904,bullying with low aggression,aggression,0.661567098288418,aggression,False
+1622030162765149952,bullying with high aggression,aggression,0.39592348127115456,bullying with low aggression,True
+1622027969601619968,bullying with low aggression,aggression,0.5771678299743769,aggression,False
+1622026613725560064,aggression,normal,0.399751194788864,bullying with low aggression,True
+1622025327416430080,normal,aggression,0.694707174629191,aggression,False
+1622024142190159872,bullying with low aggression,aggression,0.6782771871037461,aggression,False
+1622023978134170112,aggression,aggression,0.7159904010797348,aggression,False
+1622021824094640128,bullying with low aggression,aggression,0.4849277204007232,aggression,False
+1622021623640620032,aggression,aggression,0.4844446353178893,aggression,False
+1622020641317880064,aggression,aggression,0.7189805051363821,aggression,False
+1622018639103749888,normal,normal,0.9051157092584977,normal,False
+1622018289877530112,aggression,aggression,0.39939539054671924,normal,True
+1622017041480740096,normal,aggression,0.7206586811773427,aggression,False
+1622016808017590016,normal,aggression,0.8035054533724206,aggression,False
+1622015959547480064,aggression,aggression,0.3743352142378929,aggression,False
+1622011653272260096,aggression,aggression,0.7360781245461924,aggression,False
+1622011232411579904,bullying with low aggression,normal,0.392879179890536,bullying with low aggression,True
+1622010914080800000,bullying with low aggression,aggression,0.6431792707549318,aggression,False
+1622009179148800000,aggression,bullying with low aggression,0.38822422219083835,aggression,True
+1622008944817489920,aggression,normal,0.6846435816300869,normal,False
+1622007896409070080,aggression,aggression,0.6611121069791488,aggression,False
+1622007260439360000,aggression,aggression,0.48261066338943853,aggression,False
+1622006620002880000,normal,aggression,0.7668086742747822,aggression,False
+1622005902231610112,aggression,aggression,0.5478106563950181,aggression,False
+1622005814499360000,aggression,aggression,0.6755613968215229,aggression,False
+1622005382213250048,normal,aggression,0.6965866614324505,bullying with low aggression,True
+1622005212809489920,bullying with low aggression,aggression,0.5554262946236449,bullying with low aggression,True
+1622003329608960000,normal,aggression,0.6819377151430417,normal,True
+1622002802229740032,bullying with low aggression,aggression,0.5010333147378447,bullying with low aggression,True
+1622001437680059904,bullying with low aggression,aggression,0.4312540572515436,aggression,False
+1622001131974000128,aggression,aggression,0.6504062453308,aggression,False
+1622000003320349952,bullying with low aggression,bullying with low aggression,0.3755007360977209,bullying with low aggression,False
+1621998867947419904,bullying with low aggression,normal,0.48785985065998905,aggression,True
+1621998511729560064,bullying with low aggression,aggression,0.8525565900700275,aggression,False
+1621995580808630016,aggression,aggression,0.8610717168843363,aggression,False
+1621995507030660096,bullying with high aggression,bullying with low aggression,0.3391518892083471,bullying with low aggression,False
+1621994972961710080,bullying with high aggression,bullying with low aggression,0.7785789674301542,bullying with high aggression,True
+1621994942737580032,aggression,aggression,0.8242253828176735,normal,True
+1621994627061669888,aggression,aggression,0.5985335963399246,aggression,False
+1621992596519140096,bullying with low aggression,aggression,0.6753458115659622,normal,True
+1621991999707429888,normal,aggression,0.6615224740180831,aggression,False
+1621989017767000064,aggression,aggression,0.818968271342964,aggression,False
+1621988995939930112,bullying with low aggression,normal,0.56445974501949,aggression,True
+1621985412402080000,aggression,aggression,0.3636133108029786,aggression,False
+1621983212959300096,aggression,aggression,0.832674748184989,aggression,False
+1621982317580359936,bullying with low aggression,aggression,0.46052821952186795,aggression,False
+1621981725940130048,aggression,aggression,0.6194530298718972,aggression,False
+1621980388884080128,aggression,normal,0.44175028169720576,aggression,True
+1621978861192999936,normal,aggression,0.591656824775259,normal,True
+1621977386756570112,normal,aggression,0.479355192398096,normal,True
+1621977163837619968,aggression,aggression,0.5735253929194813,aggression,False
+1621976761645809920,aggression,aggression,0.8267595824110966,aggression,False
+1621975724898010112,bullying with low aggression,aggression,0.7342667574583083,aggression,False
+1621974693858109952,aggression,aggression,0.6672953845262934,aggression,False
+1621973732330980096,aggression,aggression,0.5209450901252612,aggression,False
+1621972636367470080,bullying with low aggression,normal,0.4213881969318795,normal,False
+1621970849288029952,aggression,aggression,0.8296782595765023,aggression,False
+1621970778605469952,normal,aggression,0.7215580055121069,aggression,False
+1621970593187780096,normal,aggression,0.5468746729234908,normal,True
+1621969331805360128,aggression,aggression,0.7571403395363602,aggression,False
+1621967809151429888,bullying with low aggression,aggression,0.7518217424285585,aggression,False
+1621966274023620096,aggression,aggression,0.46288457083523155,aggression,False
+1621965959601979904,aggression,bullying with low aggression,0.5995644241563194,bullying with low aggression,False
+1621965615899589888,aggression,normal,0.8879110247224632,normal,False
+1621965523742230016,bullying with high aggression,normal,0.3077261273790987,normal,False
+1621965179587099904,normal,aggression,0.4942965486254683,aggression,False
+1621964195175569920,aggression,aggression,0.7167316436302478,aggression,False
+1621964081870820096,aggression,aggression,0.7331569467427483,aggression,False
+1621964056037809920,normal,normal,0.6098415104028666,normal,False
+1621961634477469952,normal,normal,0.5467556692656496,normal,False
+1621960025743790080,aggression,aggression,0.4662170665651638,aggression,False
+1621959751553750016,aggression,aggression,0.8317949443688124,aggression,False
+1621959647572669952,bullying with low aggression,aggression,0.633581258827515,aggression,False
+1621957193120580096,aggression,aggression,0.7924346766754022,aggression,False
+1621957056751140096,aggression,aggression,0.4248745405405932,aggression,False
+1621956885137050112,aggression,aggression,0.7501347780008287,aggression,False
+1621956425781070080,aggression,normal,0.6780819848868367,normal,False
+1621955136183529984,bullying with low aggression,bullying with low aggression,0.40843559842252075,bullying with low aggression,False
+1621954700861139968,normal,aggression,0.4530062971657427,normal,True
+1621954027335429888,aggression,aggression,0.4018933827863712,bullying with high aggression,True
+1621951841977120000,aggression,aggression,0.6433081047647152,aggression,False
+1621951471997839872,bullying with low aggression,aggression,0.6859097406675065,aggression,False
+1621951169789850112,normal,aggression,0.5663245052944331,aggression,False
+1621950506837929984,aggression,aggression,0.7253557598106756,aggression,False
+1621948649021260032,normal,aggression,0.5060960363407099,aggression,False
+1621947931472320000,aggression,aggression,0.5322275040006367,aggression,False
+1621947662105700096,aggression,normal,0.874820163733782,normal,False
+1621947576353420032,aggression,aggression,0.6028872209238213,aggression,False
+1621947335289840128,aggression,aggression,0.7157673841309281,aggression,False
+1621946707670850048,aggression,normal,0.4847013336739157,normal,False
+1621945769069580032,bullying with high aggression,aggression,0.8248033846245889,aggression,False
+1621945048609979904,aggression,aggression,0.5276762109836692,aggression,False
+1621944659315409920,aggression,aggression,0.714517433011721,aggression,False
+1621944363029769984,normal,aggression,0.6075269998725212,aggression,False
+1621943303699569920,aggression,aggression,0.5954796428405883,aggression,False
+1621938351258599936,bullying with high aggression,bullying with low aggression,0.3967395715488978,bullying with low aggression,False
+1621936974264130048,aggression,normal,0.6438813859476127,normal,False
+1621936494285029888,aggression,aggression,0.5071229886311137,aggression,False
+1621935860173120000,bullying with low aggression,normal,0.6885290970345944,normal,False
+1621935506555529984,aggression,aggression,0.503912850070396,aggression,False
+1621932501135689984,aggression,aggression,0.8782332536441423,aggression,False
+1621931112120590080,aggression,normal,0.672040562413041,normal,False
+1621930332416090112,bullying with high aggression,normal,0.7493983703428088,normal,False
+1621930301210459904,normal,aggression,0.6453623572337578,aggression,False
+1621929959341029888,aggression,aggression,0.5380594399591548,aggression,False
+1621929623016669952,aggression,aggression,0.7338604697182851,normal,True
+1621927779749979904,aggression,aggression,0.7069741390336259,aggression,False
+1621926982580630016,normal,aggression,0.7390149103937301,aggression,False
+1621925278845900032,aggression,aggression,0.8112870449704325,bullying with low aggression,True
+1621925165000169984,normal,aggression,0.473154286937396,aggression,False
+1621922872015940096,aggression,aggression,0.8819451193626977,aggression,False
+1621922780420640000,bullying with high aggression,aggression,0.7860840497201708,aggression,False
+1621922721641750016,aggression,normal,0.8398548122547177,normal,False
+1621922393756160000,bullying with low aggression,aggression,0.5169343741706086,aggression,False
+1621922092772999936,bullying with low aggression,aggression,0.8402277108272677,aggression,False
+1621921705500320000,normal,normal,0.8601561153503677,normal,False
+1621921426721600000,normal,normal,0.532092499439489,normal,False
+1621920519875440128,aggression,aggression,0.35498573013121526,aggression,False
+1621920187745189888,aggression,aggression,0.8298838207110796,aggression,False
+1621919991879680000,aggression,aggression,0.5933348284836517,aggression,False
+1621919955766710016,normal,normal,0.559000085692819,normal,False
+1621918699513939968,normal,normal,0.6040120611002979,normal,False
+1621917954127389952,aggression,normal,0.49109115915851664,bullying with low aggression,True
+1621916804867099904,bullying with low aggression,bullying with low aggression,0.4805281641243669,aggression,True
+1621916569138749952,aggression,aggression,0.5464932024285558,aggression,False
+1621915071130520064,aggression,aggression,0.7062430552277862,aggression,False
+1621915061098020096,aggression,aggression,0.5497870251574647,aggression,False
+1621914466790010112,normal,aggression,0.48453948676224373,aggression,False
+1621913764378309888,bullying with low aggression,aggression,0.779233426680598,aggression,False
+1621913455077850112,aggression,normal,0.3928950209401004,normal,False
+1621913125166479872,aggression,bullying with low aggression,0.39449786703546125,bullying with low aggression,False
+1621912597980229888,aggression,aggression,0.6345113447376618,aggression,False
+1621912418879150080,aggression,aggression,0.5668310577386989,aggression,False
+1621911787913240064,aggression,aggression,0.8177357867138976,aggression,False
+1621911503677809920,normal,aggression,0.4592629765130155,aggression,False
+1621910107297639936,bullying with low aggression,aggression,0.4393860867742051,normal,True
+1621908839850279936,aggression,aggression,0.7747726893905634,aggression,False
+1621908384067770112,aggression,bullying with low aggression,0.41942243873038487,aggression,True
+1621907641709600000,bullying with low aggression,aggression,0.5492908574255022,normal,True
+1621907113990560000,bullying with low aggression,aggression,0.7291558323888389,aggression,False
+1621906801795940096,aggression,aggression,0.4304870782385995,bullying with low aggression,True
+1621906501064430080,bullying with low aggression,aggression,0.6228702339697337,aggression,False
+1621906062277210112,aggression,aggression,0.42044300411582564,normal,True
+1621905210158330112,aggression,normal,0.5455754026614369,normal,False
+1621905054050700032,aggression,aggression,0.8049033647228067,aggression,False
+1621904485332179968,aggression,aggression,0.6249236289927083,aggression,False
+1621904456848910080,normal,aggression,0.4540642085081409,aggression,False
+1621904022226759936,aggression,bullying with low aggression,0.6558248317445369,bullying with low aggression,False
+1621903933504450048,aggression,aggression,0.49790907703453857,normal,True
+1621903673583450112,aggression,aggression,0.8476209877660208,aggression,False
+1621903646211320064,bullying with low aggression,aggression,0.4103012592276072,aggression,False
+1621902953136189952,bullying with low aggression,aggression,0.618559845248763,aggression,False
+1621902095900179968,aggression,aggression,0.5066318800436088,normal,True
+1621900956366700032,bullying with high aggression,aggression,0.55965576934929,bullying with low aggression,True
+1621899871707069952,aggression,aggression,0.7965998668037789,aggression,False
+1621898241477410048,bullying with low aggression,aggression,0.41785244824160817,aggression,False
+1621898098069969920,bullying with low aggression,aggression,0.792240669887986,aggression,False
+1621897909791869952,normal,aggression,0.5968603925233416,aggression,False
+1621896791636549888,normal,aggression,0.6815145267646296,aggression,False
+1621896020186599936,bullying with low aggression,bullying with low aggression,0.6834815755327218,bullying with low aggression,False
+1621892413118700032,aggression,normal,0.5379226231044099,normal,False
+1621891948624709888,bullying with low aggression,bullying with low aggression,0.4834196735073931,bullying with low aggression,False
+1621891063144219904,aggression,normal,0.571375891208126,normal,False
+1621890740464019968,aggression,aggression,0.792035688293823,aggression,False
+1621890736437309952,aggression,aggression,0.6841841634428181,aggression,False
+1621889978233159936,aggression,aggression,0.5204509620450927,aggression,False
+1621889456910350080,normal,bullying with low aggression,0.5056847056934209,bullying with low aggression,False
+1621888467192969984,normal,normal,0.7033242977703817,normal,False
+1621886021989189888,aggression,bullying with low aggression,0.43053257568471826,normal,True
+1621885743890139904,aggression,aggression,0.45571516451217037,aggression,False
+1621884633846530048,normal,aggression,0.7859874163462117,aggression,False
+1621884497095439872,bullying with low aggression,aggression,0.5157959578156247,bullying with low aggression,True
+1621882799853649920,aggression,aggression,0.556580267290988,aggression,False
+1621881656272349952,aggression,aggression,0.7824995620315935,aggression,False
+1621881468975719936,bullying with high aggression,aggression,0.4237470704657279,bullying with low aggression,True
+1621879272741769984,aggression,aggression,0.5536167729195574,aggression,False
+1621878933657459968,normal,aggression,0.46857913899630566,aggression,False
+1621878492420790016,aggression,aggression,0.4828543253429557,bullying with low aggression,True
+1621878094415130112,normal,aggression,0.5488381111652112,normal,True
+1621878080028400128,aggression,normal,0.9554772770183073,normal,False
+1621877198398299904,bullying with low aggression,aggression,0.7921416189238112,aggression,False
+1621876212808260096,normal,aggression,0.4716976469869819,normal,True
+1621876075172329984,aggression,normal,0.48868023640162295,aggression,True
+1621875381451069952,aggression,bullying with low aggression,0.4314654849614782,aggression,True
+1621874375577459968,aggression,normal,0.6339516009991922,normal,False
+1621873809945929984,aggression,aggression,0.859397871953479,aggression,False
+1621872849815310080,bullying with low aggression,normal,0.4553633281092763,bullying with low aggression,True
+1621872563197540096,aggression,aggression,0.634989401284624,aggression,False
+1621871950921440000,bullying with low aggression,aggression,0.8205856249887873,aggression,False
+1621871575602419968,normal,aggression,0.5068126211686361,aggression,False
+1621871555201329920,bullying with low aggression,aggression,0.45191163379143157,aggression,False
+1621869883364359936,bullying with low aggression,aggression,0.5800662787053784,aggression,False
+1621869568947000064,aggression,aggression,0.7979528386318033,aggression,False
+1621869269939010048,bullying with low aggression,aggression,0.6069073370995992,aggression,False
+1621867967041469952,aggression,aggression,0.7583025349482236,aggression,False
+1621866042124389888,aggression,aggression,0.5907098164439395,aggression,False
+1621865899719369984,bullying with low aggression,aggression,0.6332297012642121,aggression,False
+1621865623088140032,aggression,aggression,0.35981548072919756,aggression,False
+1621864660336100096,bullying with high aggression,bullying with low aggression,0.4708000073542286,bullying with low aggression,False
+1621864511262129920,aggression,aggression,0.46157943819220804,normal,True
+1621864165869580032,aggression,aggression,0.46089528323666407,aggression,False
+1621862206416549888,normal,normal,0.3929667865604489,normal,False
+1621861745571549952,bullying with low aggression,aggression,0.8142057061516585,aggression,False
+1621859886253410048,aggression,normal,0.513348461086097,aggression,True
+1621859323839219968,normal,normal,0.5015658787312053,normal,False
+1621859058733939968,aggression,aggression,0.5106035913615737,aggression,False
+1621857150807970048,aggression,aggression,0.5000843658238757,normal,True
+1621828800542650112,normal,aggression,0.6675845895735133,aggression,False
+1621828423663450112,normal,aggression,0.4203486549588396,normal,True
+1621827312952950016,bullying with low aggression,bullying with low aggression,0.44566960705132563,bullying with low aggression,False
+1621826798336999936,aggression,bullying with low aggression,0.6081205216502337,bullying with low aggression,False
+1621825900915419904,bullying with low aggression,aggression,0.7573687951535074,aggression,False
+1621825547721489920,normal,aggression,0.7740916089375284,aggression,False
+1621824193082909952,bullying with low aggression,aggression,0.7699012790114245,aggression,False
+1621822210707970048,aggression,normal,0.43854729019977423,normal,False
+1621820303201420032,normal,aggression,0.5794197496770094,normal,True
+1621820207390939904,normal,aggression,0.5760802214448794,aggression,False
+1621820032576580096,aggression,aggression,0.5852211094369605,normal,True
+1621819474172059904,aggression,normal,0.7003728384077312,normal,False
+1621817421358149888,aggression,aggression,0.6807165983400966,aggression,False
+1621814878871680000,aggression,aggression,0.7845847257726358,aggression,False
+1621813295253420032,bullying with low aggression,bullying with low aggression,0.6659107427108101,bullying with low aggression,False
+1621812698026569984,normal,normal,0.5474905626701851,normal,False
+1621812244714769920,bullying with low aggression,aggression,0.6550092539536146,aggression,False
+1621809676156280064,aggression,aggression,0.540500836343043,aggression,False
+1621808327624630016,aggression,aggression,0.7454044797910713,aggression,False
+1621807993258990080,bullying with low aggression,bullying with low aggression,0.4459361998706903,bullying with low aggression,False

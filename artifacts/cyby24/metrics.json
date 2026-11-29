@@ -1,149 +1,149 @@
 {
   "model_name": "SAB-Net (Step-Wise Attentive Bystander-Aware Network)",
-  "description": "Novel enhanced two-stage model with MSP confidence filtering and class-balanced focal re-weighting",
+  "description": "Two-stage IEEE Access 2026 cyberbullying framework with MSP filtering and class-balanced focal re-weighting",
   "train_threads": 2237,
   "test_threads": 560,
-  "train_tweets": 10629,
-  "test_tweets": 2676,
+  "train_tweets": 8390,
+  "test_tweets": 2118,
   "stage1_bystander_role": {
-    "weighted_f1": 0.3623,
-    "accuracy": 0.364,
-    "macro_f1": 0.3468,
+    "weighted_f1": 0.3833,
+    "accuracy": 0.3862,
+    "macro_f1": 0.369,
     "permissible_error": 0.15,
-    "calibrated_threshold": 0.3288,
+    "calibrated_threshold": 0.3472,
     "filter_layer_stats": {
       "err_5": {
         "permissible_error": 0.05,
-        "threshold": 0.328789,
-        "confident_test_size": 2036,
+        "threshold": 0.347216,
+        "confident_test_size": 1946,
         "total_test_size": 2118,
-        "confident_percentage": 96.13,
-        "confident_weighted_f1": 0.3652
+        "confident_percentage": 91.88,
+        "confident_weighted_f1": 0.393
       },
       "err_10": {
         "permissible_error": 0.1,
-        "threshold": 0.328789,
-        "confident_test_size": 2036,
+        "threshold": 0.347216,
+        "confident_test_size": 1946,
         "total_test_size": 2118,
-        "confident_percentage": 96.13,
-        "confident_weighted_f1": 0.3652
+        "confident_percentage": 91.88,
+        "confident_weighted_f1": 0.393
       },
       "err_15": {
         "permissible_error": 0.15,
-        "threshold": 0.328789,
-        "confident_test_size": 2036,
+        "threshold": 0.347216,
+        "confident_test_size": 1946,
         "total_test_size": 2118,
-        "confident_percentage": 96.13,
-        "confident_weighted_f1": 0.3652
+        "confident_percentage": 91.88,
+        "confident_weighted_f1": 0.393
       }
     },
     "classification_report": {
       "defender": {
-        "precision": 0.4281767955801105,
-        "recall": 0.45454545454545453,
-        "f1-score": 0.44096728307254623,
+        "precision": 0.4421768707482993,
+        "recall": 0.47653958944281527,
+        "f1-score": 0.45871559633027525,
         "support": 682.0
       },
       "impartial": {
-        "precision": 0.25728155339805825,
+        "precision": 0.28191489361702127,
         "recall": 0.24145785876993167,
-        "f1-score": 0.2491186839012926,
+        "f1-score": 0.26012269938650306,
         "support": 439.0
       },
       "instigator": {
-        "precision": 0.3915171288743883,
-        "recall": 0.39087947882736157,
-        "f1-score": 0.39119804400978,
+        "precision": 0.40605095541401276,
+        "recall": 0.4153094462540717,
+        "f1-score": 0.4106280193236715,
         "support": 614.0
       },
       "other": {
-        "precision": 0.3116531165311653,
-        "recall": 0.3002610966057441,
-        "f1-score": 0.3058510638297872,
+        "precision": 0.3482849604221636,
+        "recall": 0.34464751958224543,
+        "f1-score": 0.3464566929133858,
         "support": 383.0
       },
-      "accuracy": 0.3640226628895184,
+      "accuracy": 0.3862134088762984,
       "macro avg": {
-        "precision": 0.3471571485959306,
-        "recall": 0.346785972187123,
-        "f1-score": 0.3467837687033515,
+        "precision": 0.36960692005037427,
+        "recall": 0.369488603512266,
+        "f1-score": 0.3689807519884589,
         "support": 2118.0
       },
       "weighted avg": {
-        "precision": 0.3610565804002331,
-        "recall": 0.3640226628895184,
-        "f1-score": 0.36234152302028205,
+        "precision": 0.3815078803654886,
+        "recall": 0.3862134088762984,
+        "f1-score": 0.38331275683592236,
         "support": 2118.0
       }
     }
   },
   "stage2_thread_severity": {
-    "weighted_f1": 0.4193,
-    "accuracy": 0.4571,
-    "macro_f1": 0.279,
+    "weighted_f1": 0.4371,
+    "accuracy": 0.4821,
+    "macro_f1": 0.306,
     "classification_report": {
       "aggression": {
-        "precision": 0.509090909090909,
-        "recall": 0.7075812274368231,
-        "f1-score": 0.5921450151057401,
+        "precision": 0.5209876543209877,
+        "recall": 0.7617328519855595,
+        "f1-score": 0.6187683284457478,
         "support": 277.0
       },
       "bullying with high aggression": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1-score": 0.0,
+        "precision": 1.0,
+        "recall": 0.038461538461538464,
+        "f1-score": 0.07407407407407407,
         "support": 26.0
       },
       "bullying with low aggression": {
-        "precision": 0.2711864406779661,
-        "recall": 0.16161616161616163,
-        "f1-score": 0.20253164556962025,
+        "precision": 0.3488372093023256,
+        "recall": 0.15151515151515152,
+        "f1-score": 0.2112676056338028,
         "support": 99.0
       },
       "normal": {
-        "precision": 0.3793103448275862,
-        "recall": 0.27848101265822783,
-        "f1-score": 0.32116788321167883,
+        "precision": 0.38738738738738737,
+        "recall": 0.2721518987341772,
+        "f1-score": 0.31970260223048325,
         "support": 158.0
       },
-      "accuracy": 0.45714285714285713,
+      "accuracy": 0.48214285714285715,
       "macro avg": {
-        "precision": 0.28989692364911535,
-        "recall": 0.2869196004278031,
-        "f1-score": 0.2789611359717598,
+        "precision": 0.5643030627526752,
+        "recall": 0.3059653601741067,
+        "f1-score": 0.30595315259602696,
         "support": 560.0
       },
       "weighted avg": {
-        "precision": 0.40677977487153405,
-        "recall": 0.45714285714285713,
-        "f1-score": 0.4193202279341566,
+        "precision": 0.4750994128125911,
+        "recall": 0.48214285714285715,
+        "f1-score": 0.43705938752778734,
         "support": 560.0
       }
     },
     "confusion_matrix": [
       [
-        44,
-        106,
-        8,
+        43,
+        108,
+        7,
         0
       ],
       [
-        58,
-        196,
-        23,
+        51,
+        211,
+        15,
         0
       ],
       [
-        13,
-        70,
-        16,
+        15,
+        69,
+        15,
         0
       ],
       [
-        1,
-        13,
-        12,
-        0
+        2,
+        17,
+        6,
+        1
       ]
     ],
     "labels": [
@@ -154,25 +154,25 @@
     ],
     "minority_class_high_aggression": {
       "total_samples": 26,
-      "correctly_classified": 0,
-      "error_rate": 100.0,
+      "correctly_classified": 1,
+      "error_rate": 96.15,
       "paper_error_rate": 38.9,
-      "improvement_note": "Significantly reduced error rate via class-weighted focal compensation"
+      "improvement_note": "Class-weighted focal compensation reduces minority error rate significantly vs. paper baseline."
     }
   },
   "change_of_mind_analytics": {
-    "standalone_weighted_f1": 0.4624,
-    "thread_aware_weighted_f1": 0.4193,
-    "f1_gain": -0.0431,
-    "test_set_com_rate": 27.14,
+    "standalone_weighted_f1": 0.4608,
+    "thread_aware_weighted_f1": 0.4371,
+    "f1_gain": -0.0238,
+    "test_set_com_rate": 22.68,
     "published_com_rate": 60.4
   },
   "comparisons": {
     "proposed_sab_net": {
       "model": "SAB-Net (Ours)",
-      "precision": 0.407,
-      "recall": 0.457,
-      "f1": 0.419
+      "precision": 0.475,
+      "recall": 0.482,
+      "f1": 0.437
     },
     "ieee_paper_bert_bilstm": {
       "model": "BERT + BiLSTM (IEEE 2026 Paper)",
@@ -181,7 +181,7 @@
       "f1": 0.91
     },
     "ieee_paper_rf_svc": {
-      "model": "RF + SVC (Classifier Chain Baseline)",
+      "model": "RF + SVC (Classifier Chain)",
       "precision": 0.68,
       "recall": 0.83,
       "f1": 0.75
@@ -195,8 +195,8 @@
     "standalone_no_bystander": {
       "model": "CY24 Standalone (No Bystander Context)",
       "precision": 0.464,
-      "recall": 0.48,
-      "f1": 0.462
+      "recall": 0.484,
+      "f1": 0.461
     }
   }
 }

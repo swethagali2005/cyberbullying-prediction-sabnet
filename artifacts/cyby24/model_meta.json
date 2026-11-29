@@ -1,30 +1,30 @@
 {
   "permissible_error": 0.15,
-  "role_threshold": 0.328789,
+  "role_threshold": 0.347216,
   "threshold_stats": {
     "err_5": {
       "permissible_error": 0.05,
-      "threshold": 0.328789,
-      "confident_test_size": 2036,
+      "threshold": 0.347216,
+      "confident_test_size": 1946,
       "total_test_size": 2118,
-      "confident_percentage": 96.13,
-      "confident_weighted_f1": 0.3652
+      "confident_percentage": 91.88,
+      "confident_weighted_f1": 0.393
     },
     "err_10": {
       "permissible_error": 0.1,
-      "threshold": 0.328789,
-      "confident_test_size": 2036,
+      "threshold": 0.347216,
+      "confident_test_size": 1946,
       "total_test_size": 2118,
-      "confident_percentage": 96.13,
-      "confident_weighted_f1": 0.3652
+      "confident_percentage": 91.88,
+      "confident_weighted_f1": 0.393
     },
     "err_15": {
       "permissible_error": 0.15,
-      "threshold": 0.328789,
-      "confident_test_size": 2036,
+      "threshold": 0.347216,
+      "confident_test_size": 1946,
       "total_test_size": 2118,
-      "confident_percentage": 96.13,
-      "confident_weighted_f1": 0.3652
+      "confident_percentage": 91.88,
+      "confident_weighted_f1": 0.393
     }
   }
 }

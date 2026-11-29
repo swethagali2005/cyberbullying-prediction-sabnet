@@ -11,13 +11,14 @@
 | Component    | Version |
 |--------------|---------|
 | Python       | 3.13.15 |
-| Flask        | 3.1.3   |
-| scikit-learn | 1.9.1   |
-| pandas       | 3.0.6   |
-| scipy        | 1.18.1  |
-| joblib       | 1.6.0   |
+| Flask        | 3.1.0   |
+| scikit-learn | 1.5.2   |
+| pandas       | 2.2.3   |
+| scipy        | 1.14.1  |
+| numpy        | 2.1.3   |
+| joblib       | 1.4.2   |
 | openpyxl     | 3.1.5   |
-| nltk         | 3.10.3  |
+| nltk         | 3.9.1   |
 
 **Status:** All components verified error-free on 2026-11-29. See [HOW_TO_RUN.md](HOW_TO_RUN.md) for the simplified launch guide.
 
