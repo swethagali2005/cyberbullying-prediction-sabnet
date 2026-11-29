@@ -1,0 +1,16 @@
+﻿{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "extraPaths": ["src"],
+  "include": ["src"],
+  "exclude": [
+    ".venv",
+    "**/__pycache__",
+    "**/*.pyc"
+  ],
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportUnusedImport": "none",
+  "typeCheckingMode": "off"
+}

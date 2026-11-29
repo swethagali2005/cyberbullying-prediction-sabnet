@@ -1,0 +1,13 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime logs & OS clutter
+logs/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,50 @@
+SAB-Net Cyberbullying Prediction — Version History
+====================================================
+
+VERSION 1.0.0 — 2026-09-27
+----------------------------
+Status   : VERIFIED WORKING (No errors)
+Tested On: Windows 11 | Python 3.14.7
+
+Environment (Locked):
+  Flask         3.1.3
+  scikit-learn  1.9.1
+  pandas        3.0.5
+  scipy         1.18.1
+  joblib        1.6.0
+  openpyxl      3.1.5
+  nltk          3.10.3
+
+Apps Verified:
+  [OK] Web App      -> python src/app.py        -> http://127.0.0.1:5000
+  [OK] Desktop App  -> python src/tk_app.py     -> Tkinter GUI window
+
+Core Modules Verified:
+  [OK] src/app.py                    Flask routes, session, REST API
+  [OK] src/tk_app.py                 Tkinter desktop GUI
+  [OK] src/cyby24_enhanced_engine.py SABNetPipeline.load() + predict_thread()
+  [OK] src/cyby24_dataset.py         get_curated_benchmark_threads()
+  [OK] src/rag_engine.py             get_rag_engine(), similarity_search()
+  [OK] src/metrics_utils.py          load_cyby24_metrics(), best_report()
+
+Model Artifacts Verified (artifacts/cyby24/):
+  [OK] role_vectorizer.joblib        (2.0 MB)
+  [OK] role_classifier.joblib        (1.7 MB)
+  [OK] main_vectorizer.joblib        (2.0 MB)
+  [OK] replies_vectorizer.joblib     (1.6 MB)
+  [OK] dyn_scaler.joblib             (< 1 KB)
+  [OK] severity_classifier.joblib    (3.1 MB)
+  [OK] standalone_vectorizer.joblib  (2.0 MB)
+  [OK] standalone_classifier.joblib  (1.7 MB)
+  [OK] model_meta.json               (< 1 KB)
+  [OK] vector_db.joblib              (0.7 MB)
+
+Templates Verified:
+  [OK] templates/index.html
+  [OK] templates/com_simulator.html
+  [OK] templates/benchmarks.html
+
+Sample Prediction Output (smoke test):
+  Input   : "You are so stupid and worthless"
+  Severity: bullying with low aggression
+  Result  : PASS

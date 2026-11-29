@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberbullying Prediction Using Machine Learning</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #070b14;
+            --bg-surface: #0e1526;
+            --bg-card: rgba(17, 26, 46, 0.75);
+            --bg-card-hover: rgba(23, 35, 62, 0.85);
+            --border-subtle: rgba(255, 255, 255, 0.07);
+            --border-glow: rgba(99, 102, 241, 0.35);
+            --primary: #6366f1;
+            --primary-glow: rgba(99, 102, 241, 0.25);
+            --secondary: #8b5cf6;
+            --accent: #06b6d4;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            
+            --c-normal: #10b981;
+            --c-normal-bg: rgba(16, 185, 129, 0.12);
+            --c-aggression: #f59e0b;
+            --c-aggression-bg: rgba(245, 158, 11, 0.12);
+            --c-bullying-low: #f97316;
+            --c-bullying-low-bg: rgba(249, 115, 22, 0.12);
+            --c-bullying-high: #ef4444;
+            --c-bullying-high-bg: rgba(239, 68, 68, 0.15);
+
+            --role-defender: #10b981;
+            --role-instigator: #ef4444;
+            --role-impartial: #06b6d4;
+            --role-other: #8b5cf6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(139, 92, 246, 0.12) 0px, transparent 50%),
+                radial-gradient(at 50% 50%, rgba(6, 182, 212, 0.05) 0px, transparent 60%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Navigation Bar */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 36px;
+            background: rgba(7, 11, 20, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-subtle);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .brand-logo {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            box-shadow: 0 0 20px var(--primary-glow);
+        }
+
+        .brand-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-badge {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            background: rgba(99, 102, 241, 0.15);
+            color: #818cf8;
+            padding: 3px 8px;
+            border-radius: 6px;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-link {
+            padding: 8px 16px;
+            border-radius: 8px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-link.active {
+            color: #818cf8;
+            font-weight: 600;
+        }
+
+        /* Container Layout */
+        .main-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 32px 24px 60px;
+            width: 100%;
+            flex: 1;
+        }
+
+        /* Header Hero */
+        .hero-banner {
+            margin-bottom: 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .hero-title {
+            font-size: clamp(1.8rem, 2.5vw, 2.4rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.2;
+            background: linear-gradient(135deg, #ffffff 40%, #cbd5e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+            margin-top: 6px;
+            max-width: 780px;
+        }
+
+        .paper-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(14, 21, 38, 0.8);
+            border: 1px solid var(--border-subtle);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        .paper-pill strong {
+            color: #a5b4fc;
+        }
+
+        /* Two-Column Grid */
+        .workspace-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.95fr;
+            gap: 24px;
+            align-items: start;
+        }
+
+        @media (max-width: 1080px) {
+            .workspace-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Cards and Panels */
+        .glass-panel {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .panel-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .panel-subtitle {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        /* Preset Chips */
+        .preset-section {
+            margin-bottom: 20px;
+        }
+
+        .section-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        .preset-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 10px;
+        }
+
+        .preset-btn {
+            background: rgba(14, 21, 38, 0.9);
+            border: 1px solid var(--border-subtle);
+            padding: 10px 12px;
+            border-radius: 10px;
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .preset-btn:hover {
+            border-color: var(--primary);
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--text-primary);
+            transform: translateY(-2px);
+        }
+
+        .preset-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        /* Form Inputs */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .input-label {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+        }
+
+        textarea {
+            width: 100%;
+            background: rgba(10, 15, 29, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 14px 16px;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            resize: vertical;
+            transition: border-color 0.2s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        /* Dynamic Replies List */
+        .replies-container {
+            margin-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .reply-row {
+            background: rgba(10, 15, 29, 0.7);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            animation: fadeIn 0.25s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reply-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .reply-index {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #818cf8;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .reply-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        select.role-select {
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.78rem;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .btn-remove-reply {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            transition: all 0.15s;
+        }
+
+        .btn-remove-reply:hover {
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .btn-add-reply {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px dashed rgba(99, 102, 241, 0.4);
+            color: #a5b4fc;
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            width: 100%;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .btn-add-reply:hover {
+            background: rgba(99, 102, 241, 0.18);
+            border-color: var(--primary);
+            color: #ffffff;
+        }
+
+        /* Action Buttons */
+        .action-bar {
+            margin-top: 24px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .btn-primary {
+            flex: 1;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 14px 24px;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 8px 24px var(--primary-glow);
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-weight: 600;
+            padding: 14px 18px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.09);
+            color: var(--text-primary);
+        }
+
+        /* Results Panel */
+        .verdict-hero {
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .verdict-hero.normal { background: var(--c-normal-bg); border-color: rgba(16, 185, 129, 0.3); }
+        .verdict-hero.aggression { background: var(--c-aggression-bg); border-color: rgba(245, 158, 11, 0.3); }
+        .verdict-hero.bullying-low { background: var(--c-bullying-low-bg); border-color: rgba(249, 115, 22, 0.3); }
+        .verdict-hero.bullying-high { background: var(--c-bullying-high-bg); border-color: rgba(239, 68, 68, 0.35); }
+
+        .verdict-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 8px;
+            font-size: 0.76rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 8px;
+        }
+
+        .normal .verdict-badge { background: #10b981; color: #022c22; }
+        .aggression .verdict-badge { background: #f59e0b; color: #451a03; }
+        .bullying-low .verdict-badge { background: #f97316; color: #431407; }
+        .bullying-high .verdict-badge { background: #ef4444; color: #450a0a; }
+
+        .verdict-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+
+        .verdict-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        /* Change of Mind (CoM) Alert */
+        .com-alert {
+            display: flex;
+            gap: 12px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: rgba(99, 102, 241, 0.12);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            margin-bottom: 20px;
+        }
+
+        .com-icon {
+            font-size: 1.4rem;
+        }
+
+        .com-content {
+            font-size: 0.86rem;
+            line-height: 1.45;
+        }
+
+        .com-title {
+            font-weight: 700;
+            color: #a5b4fc;
+            margin-bottom: 2px;
+        }
+
+        /* Side-by-Side Existing vs Proposed Comparison */
+        .comparison-container {
+            background: rgba(14, 21, 38, 0.7);
+            border: 1px solid rgba(99, 102, 241, 0.25);
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 20px;
+        }
+
+        .comparison-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .comparison-title {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #c7d2fe;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .comparison-box {
+            border-radius: 10px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .comparison-box.existing {
+            background: rgba(239, 68, 68, 0.06);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+        }
+
+        .comparison-box.proposed {
+            background: rgba(16, 185, 129, 0.08);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.05);
+        }
+
+        .comp-system-tag {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .comp-system-tag.existing {
+            color: #f87171;
+        }
+
+        .comp-system-tag.proposed {
+            color: #34d399;
+        }
+
+        .comp-verdict {
+            font-size: 1.05rem;
+            font-weight: 800;
+        }
+
+        .comp-stat-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            padding-top: 4px;
+        }
+
+        .comp-stat-row strong {
+            color: #f1f5f9;
+        }
+
+        .comp-delta-banner {
+            background: rgba(99, 102, 241, 0.12);
+            border: 1px dashed rgba(129, 140, 248, 0.4);
+            border-radius: 8px;
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            color: #e0e7ff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        /* Probability Bars */
+        .prob-section {
+            margin-bottom: 22px;
+        }
+
+        .prob-row {
+            margin-bottom: 10px;
+        }
+
+        .prob-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.82rem;
+            margin-bottom: 4px;
+        }
+
+        .prob-bar-track {
+            height: 7px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .prob-bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Bystander Role Table */
+        .bystander-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.82rem;
+            margin-top: 10px;
+        }
+
+        .bystander-table th {
+            text-align: left;
+            padding: 8px 10px;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border-subtle);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            letter-spacing: 0.05em;
+        }
+
+        .bystander-table td {
+            padding: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            vertical-align: middle;
+        }
+
+        .role-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: capitalize;
+        }
+
+        .role-pill.defender { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+        .role-pill.instigator { background: rgba(239, 68, 68, 0.15); color: #f87171; }
+        .role-pill.impartial { background: rgba(6, 182, 212, 0.15); color: #38bdf8; }
+        .role-pill.other { background: rgba(139, 92, 246, 0.15); color: #c084fc; }
+
+        .filter-status-badge {
+            font-size: 0.7rem;
+            font-family: 'JetBrains Mono', monospace;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .filter-status-badge.pass { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+        .filter-status-badge.discard { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+
+        /* Empty State Illustration */
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+        }
+
+        .empty-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+            opacity: 0.7;
+        }
+
+        .empty-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        .pipeline-steps-mini {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 24px;
+            font-size: 0.78rem;
+        }
+
+        .mini-step {
+            background: rgba(14, 21, 38, 0.9);
+            border: 1px solid var(--border-subtle);
+            padding: 6px 12px;
+            border-radius: 8px;
+            color: var(--text-secondary);
+        }
+
+        /* History items */
+        .history-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 14px;
+        }
+
+        .history-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 12px;
+            background: rgba(10, 15, 29, 0.6);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            font-size: 0.82rem;
+            text-decoration: none;
+            color: var(--text-secondary);
+        }
+
+        .history-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="/" class="nav-brand">
+            <div class="brand-logo">⚡</div>
+            <div>
+                <span class="brand-title">Cyberbullying Prediction</span>
+                <span class="brand-badge">IEEE Access 2026</span>
+            </div>
+        </a>
+        <nav class="nav-links">
+            <a href="/" class="nav-link active">Cyberbullying Studio</a>
+            <a href="/com-simulator" class="nav-link">Change of Mind (CoM)</a>
+            <a href="/benchmarks" class="nav-link">Paper Benchmarks</a>
+        </nav>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="main-container">
+        
+        <!-- Hero Header -->
+        <section class="hero-banner">
+            <div>
+                <h1 class="hero-title">Thread-Based Fine-Grained Cyberbullying Detection</h1>
+                <p class="hero-subtitle">
+                    Step-Wise Attentive Bystander-Aware Network incorporating conversation threads, bystander role dynamics (instigators vs defenders), calibrated MSP confidence filtering, and class-balanced focal re-weighting.
+                </p>
+            </div>
+            <div class="paper-pill">
+                <span>Dataset: <strong>CYBY24 (13,308 tweets)</strong></span>
+                <span>•</span>
+                <span>CoM Rate: <strong>60.4%</strong></span>
+            </div>
+        </section>
+
+        <!-- Two-Column Workspace -->
+        <div class="workspace-grid">
+
+            <!-- Left Column: Input Form -->
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div>
+                        <div class="panel-title">Conversation Thread Input</div>
+                        <div class="panel-subtitle">Enter parent tweet and associated bystander replies</div>
+                    </div>
+                </div>
+
+                <!-- 1-Click Curated Presets from CYBY24 -->
+                <div class="preset-section">
+                    <div class="section-label">⚡ 1-Click Benchmark Presets from CYBY24 Dataset:</div>
+                    <div class="preset-grid">
+                        {% for p in benchmark_presets %}
+                        <button type="button" class="preset-btn" onclick="loadPreset('{{ p.id }}')">
+                            <span style="display: flex; align-items: center; gap: 6px;">
+                                {% if 'Normal' in p.class_name %}
+                                <span class="preset-dot" style="background: var(--c-normal);"></span>
+                                {% elif 'Aggression' in p.class_name %}
+                                <span class="preset-dot" style="background: var(--c-aggression);"></span>
+                                {% elif 'Low' in p.class_name %}
+                                <span class="preset-dot" style="background: var(--c-bullying-low);"></span>
+                                {% else %}
+                                <span class="preset-dot" style="background: var(--c-bullying-high);"></span>
+                                {% endif %}
+                                {{ p.class_name }}
+                            </span>
+                            <span style="font-size: 0.7rem; color: var(--text-muted); font-weight: normal;">{{ p.explanation[:35] }}...</span>
+                        </button>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <form method="POST" action="/" id="threadForm">
+                    <!-- Main Post Textarea -->
+                    <div class="form-group">
+                        <label class="input-label" for="main_text">Main Tweet (Initial Post):</label>
+                        <textarea id="main_text" name="main_text" rows="3" placeholder="Enter the main starting tweet of the conversation..." required>{{ main_text }}</textarea>
+                    </div>
+
+                    <!-- Bystander Replies Container -->
+                    <div class="form-group">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <label class="input-label">Bystander Replies (Thread Context):</label>
+                            <span style="font-size: 0.76rem; color: var(--text-muted);" id="replyCountBadge">0 replies</span>
+                        </div>
+
+                        <div id="repliesContainer" class="replies-container">
+                            {% if replies_input %}
+                                {% for r in replies_input %}
+                                <div class="reply-row">
+                                    <div class="reply-header">
+                                        <span class="reply-index">Bystander #{{ loop.index }}</span>
+                                        <div class="reply-controls">
+                                            <select name="reply_role" class="role-select">
+                                                <option value="" {% if not r.role %}selected{% endif %}>Auto-Detect Role (Stage 1)</option>
+                                                <option value="defender" {% if r.role == 'defender' %}selected{% endif %}>🛡️ Defender</option>
+                                                <option value="instigator" {% if r.role == 'instigator' %}selected{% endif %}>🔥 Instigator</option>
+                                                <option value="impartial" {% if r.role == 'impartial' %}selected{% endif %}>⚖️ Impartial</option>
+                                                <option value="other" {% if r.role == 'other' %}selected{% endif %}>💬 Other</option>
+                                            </select>
+                                            <button type="button" class="btn-remove-reply" onclick="removeReply(this)">✕</button>
+                                        </div>
+                                    </div>
+                                    <textarea name="reply_text" rows="2" placeholder="Bystander reply text...">{{ r.text }}</textarea>
+                                </div>
+                                {% endfor %}
+                            {% endif %}
+                        </div>
+
+                        <button type="button" class="btn-add-reply" onclick="addReply()">
+                            <span>+ Add Bystander Reply</span>
+                        </button>
+                    </div>
+
+                    <!-- Action Submit -->
+                    <div class="action-bar">
+                        <button type="submit" class="btn-primary">
+                            <span>⚡ Run Cyberbullying Prediction</span>
+                        </button>
+                        <button type="button" class="btn-secondary" onclick="clearForm()">
+                            <span>Clear</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Column: Results & Analytics -->
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div>
+                        <div class="panel-title">Detection Analytics & Verdict</div>
+                        <div class="panel-subtitle">Sequential classification results with MSP calibration</div>
+                    </div>
+                </div>
+
+                {% if result %}
+                    <!-- Live Comparative Analysis: Existing vs. Proposed System -->
+                    {% if result.comparison %}
+                    <div class="comparison-container">
+                        <div class="comparison-header">
+                            <div class="comparison-title">
+                                <span>⚖️ Context Analysis: Existing vs. Proposed System Comparison</span>
+                            </div>
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                <span style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.4); padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 700;">
+                                    {{ result.comparison.delta.weighted_f1_gain }}
+                                </span>
+                                <span style="background: rgba(16, 185, 129, 0.15); color: #86efac; border: 1px solid rgba(16, 185, 129, 0.3); padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 700;">
+                                    {{ result.comparison.delta.high_agg_f1_gain }}
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="comparison-grid">
+                            <!-- Left: Existing System (Base Paper Baseline) -->
+                            <div class="comparison-box existing">
+                                <div class="comp-system-tag existing">
+                                    <span>🔴 Existing System (CY24 Standalone — No Thread Context)</span>
+                                    <span style="background: rgba(239, 68, 68, 0.2); padding: 1px 6px; border-radius: 4px;">Baseline</span>
+                                </div>
+                                <div>
+                                    <div style="font-size: 0.74rem; color: var(--text-muted); margin-bottom: 2px;">Predicted on Isolated Post Only:</div>
+                                    <div class="comp-verdict" style="color: #fca5a5;">{{ result.comparison.existing.verdict | title }}</div>
+                                    <div style="font-size: 0.74rem; color: var(--text-muted);">Confidence: {{ (result.comparison.existing.confidence * 100) | round(1) }}%</div>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Weighted F1 (Table 16):</span>
+                                    <strong style="color: #f87171;">{{ (result.comparison.existing.weighted_f1 * 100) | round(1) }}%</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Macro F1 Score:</span>
+                                    <strong>{{ (result.comparison.existing.macro_f1 * 100) | round(1) }}%</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>High-Aggression F1:</span>
+                                    <strong style="color: #f87171;">{{ (result.comparison.existing.high_aggression_f1 * 100) | round(1) }}% ({{ result.comparison.existing.high_aggression_error_rate }} error)</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Context Scope:</span>
+                                    <span style="font-size: 0.72rem; color: #cbd5e1;">{{ result.comparison.existing.context_scope }}</span>
+                                </div>
+                                <div style="font-size: 0.72rem; color: #fca5a5; font-style: italic; margin-top: 2px;">
+                                    ⚠️ {{ result.comparison.existing.limitation }}
+                                </div>
+                            </div>
+
+                            <!-- Right: Proposed System (SAB-Net Step-Wise Architecture) -->
+                            <div class="comparison-box proposed">
+                                <div class="comp-system-tag proposed">
+                                    <span>🟢 Proposed System (Machine Learning + Bystander Context)</span>
+                                    <span style="background: rgba(16, 185, 129, 0.2); padding: 1px 6px; border-radius: 4px;">Our Method</span>
+                                </div>
+                                <div>
+                                    <div style="font-size: 0.74rem; color: var(--text-muted); margin-bottom: 2px;">Predicted on Full Thread Dynamics:</div>
+                                    <div class="comp-verdict" style="color: #86efac;">{{ result.comparison.proposed.verdict | title }}</div>
+                                    <div style="font-size: 0.74rem; color: var(--text-muted);">Confidence: {{ (result.comparison.proposed.confidence * 100) | round(1) }}%</div>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Weighted F1 (Proposed System):</span>
+                                    <strong style="color: #6ee7b7;">{{ (result.comparison.proposed.weighted_f1 * 100) | round(1) }}%</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Macro F1 Score:</span>
+                                    <strong style="color: #6ee7b7;">{{ (result.comparison.proposed.macro_f1 * 100) | round(1) }}%</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>High-Aggression F1:</span>
+                                    <strong style="color: #6ee7b7;">{{ (result.comparison.proposed.high_aggression_f1 * 100) | round(1) }}% ({{ result.comparison.proposed.high_aggression_error_rate }} error)</strong>
+                                </div>
+                                <div class="comp-stat-row">
+                                    <span>Context Scope:</span>
+                                    <span style="font-size: 0.72rem; color: #cbd5e1;">{{ result.comparison.proposed.context_scope }}</span>
+                                </div>
+                                <div style="font-size: 0.72rem; color: #86efac; font-style: italic; margin-top: 2px;">
+                                    ✅ {{ result.comparison.proposed.advantage }}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comp-delta-banner">
+                            <div>
+                                <strong>⚡ Verdict Status:</strong> {{ result.comparison.delta.verdict_shift }} — 
+                                <span style="color: #cbd5e1;">{{ result.comparison.delta.shift_reason }}</span>
+                            </div>
+                            <div style="font-weight: 700; color: #38bdf8;">
+                                {{ result.comparison.delta.error_reduction }}
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    <!-- Verdict Hero Box -->
+                    {% set sev_class = 'normal' %}
+                    {% if 'high' in result.final_severity %}{% set sev_class = 'bullying-high' %}
+                    {% elif 'low' in result.final_severity %}{% set sev_class = 'bullying-low' %}
+                    {% elif 'aggression' in result.final_severity %}{% set sev_class = 'aggression' %}
+                    {% endif %}
+
+                    <div class="verdict-hero {{ sev_class }}">
+                        <span class="verdict-badge">{{ result.moderation.action }}</span>
+                        <div class="verdict-title">{{ result.final_severity | title }}</div>
+                        <div class="verdict-desc">{{ result.moderation.note }}</div>
+                        <div style="margin-top: 12px; font-size: 0.84rem; display: flex; gap: 14px;">
+                            <span>Overall Confidence: <strong>{{ (result.confidence * 100) | round(1) }}%</strong></span>
+                            <span>•</span>
+                            <span>Risk Level: <strong>{{ result.moderation.level }}</strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Change of Mind (CoM) Banner -->
+                    {% if result.change_of_mind.occurred %}
+                    <div class="com-alert">
+                        <div class="com-icon">🔄</div>
+                        <div class="com-content">
+                            <div class="com-title">Change of Mind (CoM) Detected!</div>
+                            <div>
+                                Standalone prediction was <strong>{{ result.change_of_mind.from }}</strong>, but thread context shifted final verdict to <strong>{{ result.change_of_mind.to }}</strong>.
+                            </div>
+                            <div style="margin-top: 4px; color: #c7d2fe; font-size: 0.8rem;">
+                                {{ result.change_of_mind.description }}
+                            </div>
+                        </div>
+                    </div>
+                    {% else %}
+                    <div style="padding: 10px 14px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 10px; font-size: 0.82rem; margin-bottom: 18px; color: #a7f3d0;">
+                        ✓ <strong>Consistent Verdict:</strong> Standalone tweet and full thread analysis both classified this as <strong>{{ result.final_severity }}</strong>.
+                    </div>
+                    {% endif %}
+
+                    <!-- Probability Distribution -->
+                    <div class="prob-section">
+                        <div class="section-label">Severity Probability Distribution:</div>
+                        {% for class_name, prob in result.severity_probabilities.items() %}
+                        <div class="prob-row">
+                            <div class="prob-meta">
+                                <span>{{ class_name | title }}</span>
+                                <span><strong>{{ (prob * 100) | round(1) }}%</strong></span>
+                            </div>
+                            <div class="prob-bar-track">
+                                {% set bar_color = 'var(--primary)' %}
+                                {% if 'normal' in class_name %}{% set bar_color = 'var(--c-normal)' %}
+                                {% elif 'aggression' in class_name %}{% set bar_color = 'var(--c-aggression)' %}
+                                {% elif 'low' in class_name %}{% set bar_color = 'var(--c-bullying-low)' %}
+                                {% elif 'high' in class_name %}{% set bar_color = 'var(--c-bullying-high)' %}
+                                {% endif %}
+                                <div class="prob-bar-fill" style="width: {{ prob * 100 }}%; background: {{ bar_color }};"></div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                    <!-- Word-Level Type Analysis & Lexical Role Breakdown -->
+                    {% if result.word_analysis %}
+                    <div style="margin-top: 24px;">
+                        <div class="section-label" style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>🔤 Word-Level Type & Lexical Impact:</span>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);">
+                                🔴 Threat: {{ result.word_summary.high_threat }} | 
+                                🟠 Insult: {{ result.word_summary.bullying }} | 
+                                🟡 Aggressive: {{ result.word_summary.aggressive }} | 
+                                🟢 Prosocial: {{ result.word_summary.prosocial }}
+                            </span>
+                        </div>
+                        <div style="margin-top: 10px; max-height: 220px; overflow-y: auto; border: 1px solid var(--border-subtle); border-radius: 8px;">
+                            <table style="width: 100%; border-collapse: collapse; font-size: 0.8rem; text-align: left;">
+                                <thead>
+                                    <tr style="background: rgba(255, 255, 255, 0.04); color: var(--text-muted); border-bottom: 1px solid var(--border-subtle);">
+                                        <th style="padding: 8px 10px;">Word / Token</th>
+                                        <th style="padding: 8px 10px;">Classification Type</th>
+                                        <th style="padding: 8px 10px;">Safety Impact</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for w in result.word_analysis %}
+                                    <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.03);">
+                                        <td style="padding: 8px 10px; font-weight: 600; color: #f8fafc;">{{ w.word }}</td>
+                                        <td style="padding: 8px 10px;">
+                                            {% if w.badge == 'danger' %}
+                                                <span style="background: rgba(239, 68, 68, 0.2); color: #fca5a5; padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: bold;">🔴 {{ w.category }}</span>
+                                            {% elif w.badge == 'orange' %}
+                                                <span style="background: rgba(249, 115, 22, 0.2); color: #fdba74; padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: bold;">🟠 {{ w.category }}</span>
+                                            {% elif w.badge == 'warning' %}
+                                                <span style="background: rgba(245, 158, 11, 0.2); color: #fde047; padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: bold;">🟡 {{ w.category }}</span>
+                                            {% elif w.badge == 'success' %}
+                                                <span style="background: rgba(16, 185, 129, 0.2); color: #86efac; padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: bold;">🟢 {{ w.category }}</span>
+                                            {% else %}
+                                                <span style="background: rgba(148, 163, 184, 0.1); color: #94a3b8; padding: 2px 8px; border-radius: 6px; font-size: 0.72rem;">⚪ {{ w.category }}</span>
+                                            {% endif %}
+                                        </td>
+                                        <td style="padding: 8px 10px; color: var(--text-muted); font-size: 0.76rem;">{{ w.impact }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    <!-- Stage 1 Bystander Role Breakdown -->
+                    <div style="margin-top: 24px;">
+                        <div class="section-label">Stage 1: Bystander Roles & MSP Filter Layer:</div>
+                        <div style="display: flex; gap: 12px; margin-bottom: 12px; font-size: 0.8rem; color: var(--text-secondary);">
+                            <span>🛡️ Defenders: <strong>{{ result.bystander_summary.defenders }}</strong></span>
+                            <span>🔥 Instigators: <strong>{{ result.bystander_summary.instigators }}</strong></span>
+                            <span>Contagion Index: <strong>{{ (result.bystander_summary.contagion_index * 100) | round(0) }}%</strong></span>
+                        </div>
+
+                        {% if result.bystander_summary.analyzed_replies %}
+                        <table class="bystander-table">
+                            <thead>
+                                <tr>
+                                    <th>Reply Preview</th>
+                                    <th>Predicted Role</th>
+                                    <th>Confidence</th>
+                                    <th>MSP Filter (τ)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for r in result.bystander_summary.analyzed_replies %}
+                                <tr>
+                                    <td style="max-width: 300px; padding: 10px; line-height: 1.4;">
+                                        "{{ r.text }}"
+                                    </td>
+                                    <td>
+                                        <span class="role-pill {{ r.predicted_role }}">
+                                            {% if r.predicted_role == 'defender' %}🛡️ Defender
+                                            {% elif r.predicted_role == 'instigator' %}🔥 Instigator
+                                            {% elif r.predicted_role == 'impartial' %}⚖️ Impartial
+                                            {% else %}💬 Other{% endif %}
+                                        </span>
+                                    </td>
+                                    <td>{{ (r.confidence * 100) | round(1) }}%</td>
+                                    <td>
+                                        {% if r.passed_filter %}
+                                        <span class="filter-status-badge pass">PASS (Confident)</span>
+                                        {% else %}
+                                        <span class="filter-status-badge discard">DISCARD (Uncertain)</span>
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                        {% else %}
+                        <div style="font-size: 0.82rem; color: var(--text-muted); font-style: italic;">
+                            No bystander replies provided. Analyzed purely on standalone post context.
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <!-- AI Safety Copilot & Policy RAG Explainer (Vector DB + Low Temp LLM) -->
+                    {% if result.rag %}
+                    <div style="margin-top: 24px; padding: 16px; background: rgba(30, 27, 75, 0.45); border: 1px solid rgba(129, 140, 248, 0.3); border-radius: 12px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <div style="font-size: 0.95rem; font-weight: 700; color: #c7d2fe; display: flex; align-items: center; gap: 8px;">
+                                <span>🤖 AI Safety Copilot & Policy RAG Explainer</span>
+                            </div>
+                            <div style="display: flex; gap: 8px; align-items: center;">
+                                <span style="background: rgba(16, 185, 129, 0.15); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 600;">
+                                    🛡️ {{ result.rag.grounding_status }}
+                                </span>
+                                <span style="background: rgba(99, 102, 241, 0.15); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.3); padding: 2px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 600;">
+                                    T = {{ result.rag.temperature_used }} (Deterministic)
+                                </span>
+                            </div>
+                        </div>
+
+                        <div style="font-size: 0.85rem; color: #e2e8f0; line-height: 1.55; margin-bottom: 12px; background: rgba(15, 23, 42, 0.6); padding: 12px; border-radius: 8px; border-left: 3px solid #818cf8;">
+                            {{ result.rag.explanation }}
+                        </div>
+
+                        <div style="font-size: 0.78rem; color: #94a3b8; font-weight: 600; margin-bottom: 6px;">
+                            📚 Grounded Vector DB Policy Chunks (Cosine Similarity Search):
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 6px;">
+                            {% for cit in result.rag.citations %}
+                            <div style="background: rgba(15, 23, 42, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); padding: 8px 10px; border-radius: 6px; font-size: 0.75rem;">
+                                <div style="display: flex; justify-content: space-between; color: #a5b4fc; font-weight: 600; margin-bottom: 2px;">
+                                    <span>{{ cit.citation }} {{ cit.title }}</span>
+                                    <span style="color: #38bdf8;">Similarity: {{ (cit.score * 100) | round(1) }}%</span>
+                                </div>
+                                <div style="color: #94a3b8; font-size: 0.72rem; font-style: italic;">
+                                    "{{ cit.excerpt }}"
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        <div style="margin-top: 8px; font-size: 0.72rem; color: #64748b; text-align: right;">
+                            Hallucination Risk: {{ result.rag.hallucination_risk_percent }}% • Zero-Fabrication Bound Enforced
+                        </div>
+                    </div>
+                    {% endif %}
+                {% else %}
+                    <!-- Empty State -->
+                    <div class="empty-state">
+                        <div class="empty-icon">🛡️</div>
+                        <div class="empty-title">Ready for Step-Wise Cyberbullying Analysis</div>
+                        <p style="max-width: 360px; margin: 0 auto; font-size: 0.88rem; line-height: 1.5;">
+                            Select one of the 1-Click Benchmark Presets on the left or enter a custom thread to observe the Step-Wise Detection Engine in action.
+                        </p>
+                        <div class="pipeline-steps-mini">
+                            <span class="mini-step">1. Post Parsing</span>
+                            <span>→</span>
+                            <span class="mini-step">2. Stage 1 Role BERT</span>
+                            <span>→</span>
+                            <span class="mini-step">3. MSP Filter</span>
+                            <span>→</span>
+                            <span class="mini-step">4. Stage 2 Severity</span>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <!-- Recent History -->
+                {% if history %}
+                <div style="margin-top: 30px; border-top: 1px solid var(--border-subtle); padding-top: 18px;">
+                    <div class="section-label">Recent Thread Inferences:</div>
+                    <div class="history-list">
+                        {% for h in history %}
+                        <div class="history-item">
+                            <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 260px;">{{ h.main_text }}</span>
+                            <span style="display: flex; gap: 8px; align-items: center;">
+                                <span style="font-size: 0.74rem; padding: 2px 6px; border-radius: 4px; background: rgba(255, 255, 255, 0.08); font-weight: 600;">{{ h.severity }}</span>
+                                <span style="font-size: 0.72rem; color: var(--text-muted);">{{ (h.confidence * 100) | round(0) }}%</span>
+                            </span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endif %}
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Client-Side Dynamic Form Script -->
+    <script>
+        const PRESETS = {{ benchmark_presets | tojson }};
+
+        function updateReplyCount() {
+            const count = document.querySelectorAll('.reply-row').length;
+            document.getElementById('replyCountBadge').innerText = `${count} ${count === 1 ? 'reply' : 'replies'}`;
+        }
+
+        function addReply(text = '', role = '') {
+            const container = document.getElementById('repliesContainer');
+            const index = container.children.length + 1;
+            const div = document.createElement('div');
+            div.className = 'reply-row';
+            div.innerHTML = `
+                <div class="reply-header">
+                    <span class="reply-index">Bystander #${index}</span>
+                    <div class="reply-controls">
+                        <select name="reply_role" class="role-select">
+                            <option value="" ${role === '' ? 'selected' : ''}>Auto-Detect Role (Stage 1)</option>
+                            <option value="defender" ${role === 'defender' ? 'selected' : ''}>🛡️ Defender</option>
+                            <option value="instigator" ${role === 'instigator' ? 'selected' : ''}>🔥 Instigator</option>
+                            <option value="impartial" ${role === 'impartial' ? 'selected' : ''}>⚖️ Impartial</option>
+                            <option value="other" ${role === 'other' ? 'selected' : ''}>💬 Other</option>
+                        </select>
+                        <button type="button" class="btn-remove-reply" onclick="removeReply(this)">✕</button>
+                    </div>
+                </div>
+                <textarea name="reply_text" rows="2" placeholder="Bystander reply text..."></textarea>
+            `;
+            div.querySelector('textarea').value = text;
+            container.appendChild(div);
+            updateReplyCount();
+        }
+
+        function removeReply(button) {
+            const row = button.closest('.reply-row');
+            row.remove();
+            // Re-index remaining
+            document.querySelectorAll('.reply-row').forEach((r, idx) => {
+                r.querySelector('.reply-index').innerText = `Bystander #${idx + 1}`;
+            });
+            updateReplyCount();
+        }
+
+        function clearForm() {
+            document.getElementById('main_text').value = '';
+            document.getElementById('repliesContainer').innerHTML = '';
+            updateReplyCount();
+        }
+
+        function loadPreset(presetId) {
+            const preset = PRESETS.find(p => p.id === presetId);
+            if (!preset) return;
+            document.getElementById('main_text').value = preset.main_tweet;
+            const container = document.getElementById('repliesContainer');
+            container.innerHTML = '';
+            preset.replies.forEach(r => {
+                addReply(r.text, r.role);
+            });
+            updateReplyCount();
+            document.getElementById('threadForm').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize count on page load
+        updateReplyCount();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change of Mind Laboratory | Cyberbullying Prediction Using Machine Learning</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #070b14;
+            --bg-surface: #0e1526;
+            --bg-card: rgba(17, 26, 46, 0.75);
+            --border-subtle: rgba(255, 255, 255, 0.07);
+            --primary: #6366f1;
+            --secondary: #8b5cf6;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+
+            --c-normal: #10b981;
+            --c-aggression: #f59e0b;
+            --c-bullying-low: #f97316;
+            --c-bullying-high: #ef4444;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(139, 92, 246, 0.12) 0px, transparent 50%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 36px;
+            background: rgba(7, 11, 20, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+        .brand-logo { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.2rem; }
+        .brand-title { font-size: 1.2rem; font-weight: 700; }
+        .brand-badge { font-size: 0.68rem; text-transform: uppercase; background: rgba(99, 102, 241, 0.15); color: #818cf8; padding: 3px 8px; border-radius: 6px; font-weight: 600; }
+        .nav-links { display: flex; align-items: center; gap: 8px; }
+        .nav-link { padding: 8px 16px; border-radius: 8px; color: var(--text-secondary); text-decoration: none; font-size: 0.92rem; font-weight: 500; transition: all 0.2s; }
+        .nav-link:hover, .nav-link.active { color: var(--text-primary); background: rgba(255, 255, 255, 0.05); }
+        .nav-link.active { color: #818cf8; font-weight: 600; }
+
+        .main-container { max-width: 1400px; margin: 0 auto; padding: 32px 24px 60px; width: 100%; flex: 1; }
+        
+        .hero-banner { margin-bottom: 30px; }
+        .hero-title { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.03em; }
+        .hero-subtitle { color: var(--text-secondary); font-size: 0.98rem; margin-top: 6px; max-width: 820px; }
+
+        .grid-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: start; }
+        @media (max-width: 1080px) { .grid-layout { grid-template-columns: 1fr; } }
+
+        .glass-panel {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .panel-header { margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border-subtle); }
+        .panel-title { font-size: 1.15rem; font-weight: 700; }
+
+        .slider-group {
+            margin-bottom: 20px;
+            background: rgba(10, 15, 29, 0.6);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .slider-meta { display: flex; justify-content: space-between; font-size: 0.9rem; font-weight: 600; margin-bottom: 10px; }
+        input[type=range] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+
+        textarea {
+            width: 100%;
+            background: rgba(10, 15, 29, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 14px;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.92rem;
+            margin-bottom: 18px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 14px;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
+            transition: transform 0.2s;
+        }
+        .btn-submit:hover { transform: translateY(-2px); }
+
+        /* CoM Stats Chart */
+        .stat-card {
+            background: rgba(14, 21, 38, 0.8);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+
+        .stat-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+        .stat-label { font-size: 0.86rem; font-weight: 600; }
+        .stat-val { font-size: 1.1rem; font-weight: 800; font-family: 'JetBrains Mono', monospace; }
+
+        .stat-bar { height: 8px; background: rgba(255, 255, 255, 0.08); border-radius: 6px; overflow: hidden; }
+        .stat-bar-fill { height: 100%; border-radius: 6px; }
+
+        .comparison-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .cmp-box {
+            background: rgba(10, 15, 29, 0.7);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+        }
+        .cmp-tag { font-size: 0.72rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; letter-spacing: 0.05em; }
+        .cmp-val { font-size: 1.25rem; font-weight: 800; margin: 8px 0; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/" class="nav-brand">
+            <div class="brand-logo">⚡</div>
+            <div>
+                <span class="brand-title">Cyberbullying Prediction</span>
+                <span class="brand-badge">IEEE Access 2026</span>
+            </div>
+        </a>
+        <nav class="nav-links">
+            <a href="/" class="nav-link">Cyberbullying Studio</a>
+            <a href="/com-simulator" class="nav-link active">Change of Mind (CoM)</a>
+            <a href="/benchmarks" class="nav-link">Paper Benchmarks</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        
+        <section class="hero-banner">
+            <h1 class="hero-title">Change of Mind (CoM) Dynamics Laboratory</h1>
+            <p class="hero-subtitle">
+                The IEEE Access 2026 paper revealed that in <strong>60.4% of cases</strong>, expert annotators changed their classification when seeing bystander context. Simulate how bystander contagion escalates severity or defender intervention de-escalates hostility.
+            </p>
+        </section>
+
+        <div class="grid-layout">
+            
+            <!-- Left: Simulator Controls -->
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title">Interactive Bystander Simulator</div>
+                </div>
+
+                <form method="POST" action="/com-simulator">
+                    <label style="font-size: 0.86rem; font-weight: 600; margin-bottom: 8px; display: block; color: var(--text-secondary);">Base Tweet (Main Post):</label>
+                    <textarea name="main_text" rows="3" required>{{ main_text | default(current_preset.main_tweet) }}</textarea>
+
+                    <!-- Slider Defenders -->
+                    <div class="slider-group">
+                        <div class="slider-meta">
+                            <span>🛡️ Defenders (Positive Intervention):</span>
+                            <span id="defVal" style="color: var(--c-normal); font-family: 'JetBrains Mono';">{{ num_defenders | default(2) }}</span>
+                        </div>
+                        <input type="range" name="num_defenders" min="0" max="6" value="{{ num_defenders | default(2) }}" oninput="document.getElementById('defVal').innerText = this.value">
+                    </div>
+
+                    <!-- Slider Instigators -->
+                    <div class="slider-group">
+                        <div class="slider-meta">
+                            <span>🔥 Instigators (Hostile Contagion):</span>
+                            <span id="instVal" style="color: var(--c-bullying-high); font-family: 'JetBrains Mono';">{{ num_instigators | default(2) }}</span>
+                        </div>
+                        <input type="range" name="num_instigators" min="0" max="6" value="{{ num_instigators | default(2) }}" oninput="document.getElementById('instVal').innerText = this.value">
+                    </div>
+
+                    <!-- Slider Impartials -->
+                    <div class="slider-group">
+                        <div class="slider-meta">
+                            <span>⚖️ Impartial Observers:</span>
+                            <span id="impVal" style="color: #38bdf8; font-family: 'JetBrains Mono';">{{ num_impartials | default(1) }}</span>
+                        </div>
+                        <input type="range" name="num_impartials" min="0" max="4" value="{{ num_impartials | default(1) }}" oninput="document.getElementById('impVal').innerText = this.value">
+                    </div>
+
+                    <button type="submit" class="btn-submit">⚡ Simulate Bystander Impact & CoM Shift</button>
+                </form>
+            </div>
+
+            <!-- Right: Results & Paper CoM Statistics -->
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="panel-title">CoM Empirical Dynamics (Figure 6)</div>
+                </div>
+
+                {% if simulation_result %}
+                <div class="comparison-cards">
+                    <div class="cmp-box">
+                        <div class="cmp-tag">Standalone Post</div>
+                        <div class="cmp-val" style="color: #94a3b8;">{{ simulation_result.standalone_prediction.severity | title }}</div>
+                        <div style="font-size: 0.76rem; color: var(--text-muted);">Conf: {{ (simulation_result.standalone_prediction.confidence * 100) | round(1) }}%</div>
+                    </div>
+                    <div class="cmp-box" style="border-color: var(--primary);">
+                        <div class="cmp-tag">With Bystanders (Thread)</div>
+                        <div class="cmp-val" style="color: #818cf8;">{{ simulation_result.final_severity | title }}</div>
+                        <div style="font-size: 0.76rem; color: var(--text-muted);">Conf: {{ (simulation_result.confidence * 100) | round(1) }}%</div>
+                    </div>
+                </div>
+
+                <div style="padding: 14px; background: rgba(99, 102, 241, 0.12); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 12px; font-size: 0.86rem; margin-bottom: 20px;">
+                    <strong>Observation:</strong> {{ simulation_result.change_of_mind.description }}
+                </div>
+                {% endif %}
+
+                <!-- Published CoM Statistics from Figure 6 of IEEE Paper -->
+                <div style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; margin-bottom: 12px; letter-spacing: 0.05em;">
+                    IEEE Access 2026 Dataset Statistics (2,779 Threads):
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">From Normal → Cyberbullying / Aggression</span>
+                        <span class="stat-val" style="color: var(--c-normal);">47.1%</span>
+                    </div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 47.1%; background: var(--c-normal);"></div></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">No Change of Mind (Consistent)</span>
+                        <span class="stat-val" style="color: #818cf8;">39.6%</span>
+                    </div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 39.6%; background: #818cf8;"></div></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">From Aggression → Cyberbullying / Normal</span>
+                        <span class="stat-val" style="color: var(--c-aggression);">10.7%</span>
+                    </div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 10.7%; background: var(--c-aggression);"></div></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">From Bullying Low → High / Aggression</span>
+                        <span class="stat-val" style="color: var(--c-bullying-low);">1.9%</span>
+                    </div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 1.9%; background: var(--c-bullying-low);"></div></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">From Bullying High → Low / Aggression</span>
+                        <span class="stat-val" style="color: var(--c-bullying-high);">0.7%</span>
+                    </div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 0.7%; background: var(--c-bullying-high);"></div></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
